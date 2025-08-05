@@ -1,664 +1,653 @@
-_the Unending Coil of Bahamut (Ultimate)_
+# the Unending Coil of Bahamut (Ultimate)
 
-___UCOB - Triangle + ABC Cardinals___
+**NAUR**
 
-wms03QIAAH8AAJ+ZAqCZAgAAAACgmQKfmQIAAAAAl3WmhwEAwD6lhwEAwD4fVUNPQiAtIFRyaWFuZ2xlICsgQUJDIENhcmRpbmFscw==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.Ad0C_9oHAMhVmsAC34EC7IkB3oECl8ACsGLZB4g32QfH0gHZhAG3B6Z1twfZB8dVBE5BVVI.CCq3Cg
 
-___UCOB - Neurolinks + Static divebombs + Mid stack point___
+**Triangle + ABC Cardinals**
 
-wms03QIAAPf2qAIAn5MBkHUAiKoCm5oCAMadAYsBAN2KAdpwAMJh3XUA9ldJALMFNlVDT0IgLSBOZXVyb2xpbmtzICsgU3RhdGljIGRpdmVib21icyArIE1pZCBzdGFjayBwb2ludA==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.Ad0CfwAAAACfmQKgmQIAAKCZAp-ZAgAAl3WmhwHAPqWHAcA-GFRyaWFuZ2xlICsgQUJDIENhcmRpbmFscw.Q25V9g
 
-___UCOB - Neurolinks + Static divebombs + ABCD markers for divebombs___
+**Neurolinks + Static divebombs + Mid stack point**
 
-wms03QIAAP/wqAIAl5MBmHUAjqoClZoCAL6dAYF1AKexAosBAN+KAZh6AJZXqXoA6lRNALkFQVVDT0IgLSBOZXVyb2xpbmtzICsgU3RhdGljIGRpdmVib21icyArIEFCQ0QgbWFya2VycyBmb3IgZGl2ZWJvbWJz
+https://sourpuh.github.io/waymarkstudio?preset=wms1.Ad0C96wHALRLyqEC094B5G3U3gHHoQKSUrcIkdYBrmmOFol9wgz1B-dQL05ldXJvbGlua3MgKyBTdGF0aWMgZGl2ZWJvbWJzICsgTWlkIHN0YWNrIHBvaW50.OwafWA
 
-___UCOB - Neurolinks (Flipped triangle) + Static divebombs + Mid stack point___
+**Neurolinks + Static divebombs + ABCD markers for divebombs**
 
-wms03QIAAP+DdADlQpZzAMNBagCujwGQrgIA13DWAgCkA8poALi5AsmgAgDegwGOBAD5eUlVQ09CIC0gTmV1cm9saW5rcyAoRmxpcHBlZCB0cmlhbmdsZSkgKyBTdGF0aWMgZGl2ZWJvbWJzICsgTWlkIHN0YWNrIHBvaW50
+https://sourpuh.github.io/waymarkstudio?preset=wms1.Ad0C_6wHAM0DxKECyY8B7G3crQLBoQKMoQGtfNmtArcIkYcB7HLkWtWBAbhY-QfrATpOZXVyb2xpbmtzICsgU3RhdGljIGRpdmVib21icyArIEFCQ0QgbWFya2VycyBmb3IgZGl2ZWJvbWJz.O77D3A
 
-___NAUR___
+**Neurolinks (Flipped triangle) + Static divebombs + Mid stack point**
 
-wms03QIAAP/0xwIAl6wBxpEBAKbXAr24AgD4twEAANCMAQAA/3z/fACQToB9AJBOAAAABE5BVVI=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.Ad0C_-QGAN5f53rDogGybKGhAfkF0C-spwK10AGNBLlc5mHa2QGtpwKAJNUC19kBQk5ldXJvbGlua3MgKEZsaXBwZWQgdHJpYW5nbGUpICsgU3RhdGljIGRpdmVib21icyArIE1pZCBzdGFjayBwb2ludA.A2BwzQ
 
-_Sigmascape V4.0 (Savage)_
+# Sigmascape V4.0 (Savage)
 
-___O8S - God Kefka___
+**God Kefka**
 
-wms08wIAAD9VAMmqAtauAgD/AQgAxKkC464CADacXwDZBJNeAKsDD084UyAtIEdvZCBLZWZrYQ==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AfMCPwUAQU-HqgLcrgK9AQ6GqgLdrgJ4ol-XBI1e6QIJR29kIEtlZmth.8fBnsA
 
-_the Weapon's Refrain (Ultimate)_
+# the Weapon's Refrain (Ultimate)
 
-___UWU - Titan Goal Positions + Primal Roulette Positions___
+**NAUR**
 
-wms0CQMAAP/AmQwA8KkLivYMANSXDNSYDADE9gy+twsA4JUMxJQMAOj7CY7dCgCivArqhQ0AipcNpJgMAP6VDDZVV1UgLSBUaXRhbiBHb2FsIFBvc2l0aW9ucyArIFByaW1hbCBSb3VsZXR0ZSBQb3NpdGlvbnM=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AQkD__ztCwCMvwvELKMNnJUBtFvELIzEAZM8tFvMngG8zQHELLvNAcQstFvLngHbbwROQVVS.u1S2Pg
 
-___NAUR___
+**Titan Goal Positions + Primal Roulette Positions**
 
-wms0CQMAAP/AmgwA6LELmIMNAMCaDMCaDACYgw3osQsAwJoMyIwNAMiMDcCaDADQ8QnAmgwAwJoMsM8KALDPCgROQVVS
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AQkD_7zxCwC4yQuEKMcfzoQBnE6YJ4ytAf05qEyII8_NAa2UAZWNAa6UAdLNAegmxkwwVGl0YW4gR29hbCBQb3NpdGlvbnMgKyBQcmltYWwgUm91bGV0dGUgUG9zaXRpb25z.guI9qA
 
-_the Forbidden Land, Eureka Hydatos_
+# the Forbidden Land, Eureka Hydatos
 
-___Ozma___
+**Ozma**
 
-wms0OwMAAHfPiQL8rAvgyAeTyAX8rAumwwH0tAH8rAuowwGIIJCuC/7wBKezBJCuC4DxBM+JApCuC7BtBE96bWE=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ADsDd8-JAvysC-DIB5PIBfysC6bDAfS0AfysC6jDAYggkK4L_vAEp7MEkK4LgPEEz4kCkK4LsG0ET3ptYQ.e1IJ7Q
 
-_Eden's Gate: Resurrection (Savage)_
+# Eden's Gate: Resurrection (Savage)
 
-___E1S - Standard___
+**Standard**
 
-wms0VQMAAD+g/goAoP4K4LYNAKD+CuC2DQDgtg2g/goA4LYNsMwLAMCaDNDoDADAmgwORTFTIC0gU3RhbmRhcmQ=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AVUDP8CaDADAmgyfnAGfnAGgnAGfnAGgnAGgnAGfnAGgnAGPTgCQTgAIU3RhbmRhcmQ.W6JZIQ
 
-_Eden's Gate: Inundation (Savage)_
+# Eden's Gate: Inundation (Savage)
 
-___E3S - Standard___
+**Standard**
 
-wms0VwMAAPvQ8QkAgNkMsMMOAIDZDMCaDACQqgywzAsAoPsL0OgMAKD7C4DcCwDQ8QmA2QwA0PEJDkUzUyAtIFN0YW5kYXJk
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AVcD-8CaDACopQvvqALYswHwqALYswEA6IQBj074VZBO-FW_PtezAcA-17MBCFN0YW5kYXJk.DNqilw
 
-_Eden's Gate: Sepulture (Savage)_
+# Eden's Gate: Sepulture (Savage)
 
-___E4S - Uptime Boulders + Uptime Gaols___
+**Uptime Boulders + Uptime Gaols**
 
-wms0WAMAAOug/goAsMwL4LYNALDMC4DTDgCA4gnAmgwA8IQOwJoMAOC5DIDiCQCA4gkkRTRTIC0gVXB0aW1lIEJvdWxkZXJzICsgVXB0aW1lIEdhb2xz
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AVgD68CaDAC48wufnAGHJ6CcAYcnwLgCt5ECALiRAgCoRr-4AreRAh5VcHRpbWUgQm91bGRlcnMgKyBVcHRpbWUgR2FvbHM.IsAxUA
 
-_the Dancing Plague (Extreme)_
+# the Dancing Plague (Extreme)
 
-___The Dancing Plague (Titania) - PF___
+**The Dancing Plague (Titania) - PF**
 
-wms0WgMAAP/AmgwAsMwLsMwLAMCaDMCaDADQ6AzQ6AwAwJoM0PEJANDxCdDxCQCwww6www4AsMMOsMMOANDxCSFUaGUgRGFuY2luZyBQbGFndWUgKFRpdGFuaWEpIC0gUEY=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AVoD_8CaDADAmgwAj06PTgAAkE6QTgDvqALvqALvqALwqALwqALwqALwqALvqAIhVGhlIERhbmNpbmcgUGxhZ3VlIChUaXRhbmlhKSAtIFBG.skaCzA
 
-_the Minstrel's Ballad: Hades's Elegy_
+# the Minstrel's Ballad: Hades's Elegy
 
-___Hades's Elegy - Exaflare Safespot___
+**Exaflare Safespot**
 
-wms0dQMAAC/AmgwAsMwL0OgMAMCaDMCaDADQ6AywzAsAwJoMsMwLALDMCyFIYWRlcydzIEVsZWd5IC0gRXhhZmxhcmUgU2FmZXNwb3Q=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AXUDL8CaDADAmgwAj06QTgAAkE6PTgCPTo9OEUV4YWZsYXJlIFNhZmVzcG90.3HlbwQ
 
-_the Epic of Alexander (Ultimate)_
+# the Epic of Alexander (Ultimate)
 
-___TEA - Cardinal/Intercardinal + Almighty Judgment box___
+**NAUR**
 
-wms0dwMAAP/AmgwAgN8KwJcNAMCaDMCaDADAlw2A3woAwJoMoP4KAKD+CsCXDQCg/grAlw0AwJcN8I0LAMCXDTRURUEgLSBDYXJkaW5hbC9JbnRlcmNhcmRpbmFsICsgQWxtaWdodHkgSnVkZ21lbnQgYm94
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AXcD_8CaDADAmgwA69YB7NYB84ABAOzWAevWAQCAfQDs1gEAAIB9gH2AfQROQVVS.a-mQSg
 
-___UWU - Valith's guide/strat waymarks___
+**Cardinal/Intercardinal + Almighty Judgment box**
 
-wms0dwMAAP/ymQwAspsM7rYNAOKZDOiaDAD0sQ2StQ0AprANxJkMAJ6MC+CzDgDAkwzqxgsApqkO1OoMAIasDiNVV1UgLSBWYWxpdGgncyBndWlkZS9zdHJhdCB3YXltYXJrcw==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AXcD_6D7CwCg-wugH5-cAaCcAaAfoB-gnAGfnAGgH_98_3ygnAH_fKCcAaCcAa9toJwBLkNhcmRpbmFsL0ludGVyY2FyZGluYWwgKyBBbG1pZ2h0eSBKdWRnbWVudCBib3g.n25Jxg
 
-___NAUR___
+**Valith's guide/strat waymarks**
 
-wms0dwMAAP/AmgwA1MMKrPENAMyZC8CaDACs8Q3UwwoAwJoMwJcNAMCaDKzxDQDAmgzAmgwAwJcNwJcNAMCXDQROQVVS
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AXcD_6T9DACS3AyxY99AyjmvQrti4lXuN5RU32PzzwG8tgHRSLm2AZTNAc8S9M8BHVZhbGl0aCdzIGd1aWRlL3N0cmF0IHdheW1hcmtz.GMK--Q
 
-_Eden's Verse: Fulmination (Savage)_
+# Eden's Verse: Fulmination (Savage)
 
-___E5S - Uptime Intercardinal Clouds___
+**Uptime Intercardinal Clouds**
 
-wms0igMAAP+wzAsAsMwL0OgMALDMC7DMCwDQ6AzQ6AwA0OgMoP4KAKD+CuC2DQCg/gqg/goA4LYN4LYNAOC2DSFFNVMgLSBVcHRpbWUgSW50ZXJjYXJkaW5hbCBDbG91ZHM=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AYoD_8CaDADAmgyPTo9OkE6PTo9OkE6QTpBOn5wBn5wBoJwBn5wBn5wBoJwBoJwBoJwBG1VwdGltZSBJbnRlcmNhcmRpbmFsIENsb3Vkcw._-A0eA
 
-_Eden's Verse: Furor (Savage)_
+# Eden's Verse: Furor (Savage)
 
-___E6S - Standard___
+**Standard**
 
-wms0iwMAAP/AmgwAoIEK4LMOAMCaDMCaDADgsw6ggQoAwJoMsMwLALDMC9DoDACwzAuwzAsA0OgM0OgMANDoDA5FNlMgLSBTdGFuZGFyZA==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AYsD_8CaDADAmgwAn5kCoJkCAACgmQKfmQIAj06PTpBOj06PTpBOkE6QTghTdGFuZGFyZA.z3_ocA
 
-_Eden's Verse: Iconoclasm (Savage)_
+# Eden's Verse: Iconoclasm (Savage)
 
-___E7S - Standard___
+**Standard**
 
-wms0jAMAAD/gtg0AgOIJgNMOALDMC4DiCQDQ6Ayg/goAgNMOoP4KAKD+CuC2DQCg/goORTdTIC0gU3RhbmRhcmQ=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AYwDP8CaDADAmgygnAG_uALAuAKPTr-4ApBOn5wBwLgCn5wBn5wBoJwBn5wBCFN0YW5kYXJk.t6Bfzg
 
-_Eden's Verse: Refulgence (Savage)_
+# Eden's Verse: Refulgence (Savage)
 
-___E8S - Standard___
+**Standard**
 
-wms0jQMAAP/AmgwAgOIJgNMOAMCaDMCaDACA0w6A4gkAwJoMsMwLALDMC9DoDACwzAvQ6AwA0OgMsMwLANDoDA5FOFMgLSBTdGFuZGFyZA==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AY0D_8CaDADAmgwAv7gCwLgCAADAuAK_uAIAj06PTpBOj06QTpBOj06QTghTdGFuZGFyZA.itovRA
 
-_Cinder Drift (Extreme)_
+# Cinder Drift (Extreme)
 
-___Cinder Drift (Ruby Weapon) - Clock Positions___
+**Clock Positions**
 
-wms0kAMAAP/AmgwAgOIJgNMOAMCaDMCaDACA0w6A4gkAwJoM8IQOAJCwCvCEDgDwhA6QsAoA8IQOkLAKAJCwCixDaW5kZXIgRHJpZnQgKFJ1YnkgV2VhcG9uKSAtIENsb2NrIFBvc2l0aW9ucw==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AZAD_8CaDADAmgwAv7gCwLgCAADAuAK_uAIAsOoBr-oBsOoBsOoBr-oBsOoBr-oBr-oBD0Nsb2NrIFBvc2l0aW9ucw.nm2D3g
 
-_the Seat of Sacrifice (Extreme)_
+# the Seat of Sacrifice (Extreme)
 
-___Seat of Sacrifice (Warrior of Light) - Role Groups + Meteor Markers___
+**Role Groups + Meteor Markers**
 
-wms0mwMAAH+g/goAkLAK4LYNAJCwCuC2DQDwhA6g/goA8IQOwJoMAOC8C9DoDACA2QywzAsAgNkMQ1NlYXQgb2YgU2FjcmlmaWNlIChXYXJyaW9yIG9mIExpZ2h0KSAtIFJvbGUgR3JvdXBzICsgTWV0ZW9yIE1hcmtlcnM=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AZsDf8CaDADAmgyfnAGv6gGgnAGv6gGgnAGw6gGfnAGw6gEA312QTsA-j07APhxSb2xlIEdyb3VwcyArIE1ldGVvciBNYXJrZXJz.6gnIBg
 
-_Castrum Marinum (Extreme)_
+# Castrum Marinum (Extreme)
 
-___Castrum Marinum (Emerald Weapon) - Cardinal/Intercardinal Markers___
+**Cardinal/Intercardinal Markers**
 
-wms0pwMAAP/AmgwAoP4K4LYNAMCaDMCaDADgtg2g/goAwJoMkLAKAJCwCvCEDgCQsArwhA4A8IQOkLAKAPCEDkFDYXN0cnVtIE1hcmludW0gKEVtZXJhbGQgV2VhcG9uKSAtIENhcmRpbmFsL0ludGVyY2FyZGluYWwgTWFya2Vycw==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AacD_8CaDADAmgwAn5wBoJwBAACgnAGfnAEAr-oBr-oBsOoBr-oBsOoBsOoBr-oBsOoBHkNhcmRpbmFsL0ludGVyY2FyZGluYWwgTWFya2Vycw.G8Vntg
 
-___Castrum Marinum (Emerald Weapon) - Phase 2 Swords___
+**Phase 2 Swords**
 
-wms0pwMAAP/Wwg3QD4D7CfS6DgCqsw280goAyLkOgPsJAOSUC/TtDQDm+gmQtw4A1t4N1oYLAOS7Dsr5CQCy2goxQ2FzdHJ1bSBNYXJpbnVtIChFbWVyYWxkIFdlYXBvbikgLSBQaGFzZSAyIFN3b3Jkcw==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AKcD_9bCDdAPgPsJ9LoOAKqzDbzSCgDIuQ6A-wkA5JQL9O0NAOb6CZC3DgDW3g3WhgsA5LsOyvkJALLaCg5QaGFzZSAyIFN3b3Jkcw.u-dvZg
 
-_Delubrum Reginae (Savage)_
+# Delubrum Reginae (Savage)
 
-___DRS - Trinity Seeker___
+**Trinity Seeker**
 
-wms0qQMAAP8A/nzQrx/AuAKAfZDoIQD+fNCgJL+4AoB9kOgh7qYBgH30xiDOsAGAffSlI7GwAf58uKkj5a0BgH3QwyAURFJTIC0gVHJpbml0eSBTZWVrZXI=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AKkD_wD-fNCvH8C4AoB9kOghAP580KAkv7gCgH2Q6CHupgGAffTGIM6wAYB99KUjsbAB_ny4qSPlrQGAfdDDIA5UcmluaXR5IFNlZWtlcg.jgYpCw
 
-___DRS - Dahu___
+**Dahu**
 
-wms0qQMAAP+s/wm+uwHw0w+WjQu+uwG47xDAgArAuwG8+hHA9gjAuwHG7BDQ9wfAuwHwhA7AmgzAuwHwhA7AmgzAuwGAxBPQ9wfAuwGAxBMKRFJTIC0gRGFodQ==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AKkD_6z_Cb67AfDTD5aNC767AbjvEMCACsC7Abz6EcD2CMC7AcbsEND3B8C7AfCEDsCaDMC7AfCEDsCaDMC7AYDEE9D3B8C7AYDEEwREYWh1.fI-CmA
 
-___DRS - The Queen's Guard___
+**The Queen's Guard**
 
-wms0qQMAAP+05B3fvwqX4hX24R/fvwqh5hO+5B3fvwrZ5xHc5hvfvwq75BOw6h7fvwqjvhW0hh/fvwqRohLKxBzfvwq3oBLirxzfvwr1mxUXRFJTIC0gVGhlIFF1ZWVuJ3MgR3VhcmQ=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AakD_6jkHd-_CvfkEwyf_QHO_QGpARae_QHL_QE8iIYBq9kBjKIB5sIB3Z8BwMQBxbQB_bYBEVRoZSBRdWVlbidzIEd1YXJk.8LLFaQ
 
-___DRS - Bozjan Phantom___
+**Bozjan Phantom**
 
-wms0qQMAAP/4thbN6wu/ri+m9RfN6wu/ri+ysBnN6wu/ri/M7RrN6wu/ri+YuBbN6wvvrSqY9hfN6wvvrSrUshnN6wvvrSqI7xrN6wvvrSoURFJTIC0gQm96amFuIFBoYW50b20=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AakD_4DTGM3rC5fuLIecAqfAAtldp8ACsl2nwALMmgKnwALnmgKowALnXKjAAtRfqMACiJwCqMACDkJvemphbiBQaGFudG9t.jYfMkA
 
-___DRS - Trinity Avowed___
+**Trinity Avowed**
 
-wms0qQMAAP/hmSHfmxbXuQ2t6h3fmxbtgAqLkyHfmxbB1AbrxSTfmxbR/Qn1niHfmxbzrQvPmCHfmxbTgQrDtCLfmxaB9AnpvCLfmxazsQsURFJTIC0gVHJpbml0eSBBdm93ZWQ=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AakD_4uYId-bFo2HCtUBybID3q0DoAaABcyyA9-tA7wJ6QblpgFDugW3nAGME92kAaWqAQ5UcmluaXR5IEF2b3dlZA.CXC8mA
 
-___DRS - Stygimoloch Lord___
+**Stygimoloch Lord**
 
-wms0qQMAAP//5DKvqBezzBjn1zCvqBfJyBax5DKvqBeDrxTD8DSvqBfPvBaX3jCvqBfBwRid1zCvqBf9rxST9jSvqBf7sRSd8zSvqBe5yRgWRFJTIC0gU3R5Z2ltb2xvY2ggTG9yZA==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AakD_9fmMq-oF9u9FtgB144C8I4C7QqmAtiOAuuJAowBwIgC5YMCuo8C3o0Cu48C4IsCxYwC3YsCEFN0eWdpbW9sb2NoIExvcmQ.mSdfNw
 
-___DRS - The Queen___
+**The Queen**
 
-wms0qQMAAP/h1SOvrhX54jK3uCKvrhX11DKj9B+vrhXb5zKn5R6vrhWn2TLPlSGvrhX7wjXdlCGvrhW/kTTLlCGvrhX9tjGVlCGvrhWXnTAPRFJTIC0gVGhlIFF1ZWVu
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AakD_8OdIa-uFYnwMp24ApAN85oBlBugqQGuCJy4AuIW9Afx0gLmCLWhAfgIjLkBrgny0gIJVGhlIFF1ZWVu.84tmRQ
 
-___DRS - The Queen Braindead___
+**The Queen Braindead**
 
-wms0qQMAAP+BmSGvrhX19TO3/h+vrhXn0zLvmSGvrhXzrjH1tiKvrhXP2TKb/R+vrhWHkzWd4h6vrhWF+TPltiKvrhXvnTC90yOvrhW/ujEZRFJTIC0gVGhlIFF1ZWVuIEJyYWluZGVhZA==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AakD_-2aIa-uFbvYMuwBuZ0BtpwB1AR-yKkBh5wBkwHSnQHLugLQuALJoAH3mwHMugLPuAL8nQETVGhlIFF1ZWVuIEJyYWluZGVhZA.ZfQlgg
 
-_Eden's Promise: Umbra (Savage)_
+# Eden's Promise: Umbra (Savage)
 
-___E9S - Happy Brambles___
+**Happy Brambles**
 
-wms0sgMAAP/e9QoAorYL9PsMAOzxCpS5DQDo+wzKvAsA5LoNxrMLAP72Cpa3DQDGwAu+9gwAkLcN+vgKAN79DBRFOVMgLSBIYXBweSBCcmFtYmxlcw==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AbID_7qXDAColgzboQGFYLpku6QB2qEBwGXvWrykAfNjqZ8B3J8B4VWEX-igAb-eAbZnDkhhcHB5IEJyYW1ibGVz.lHTx3Q
 
-___E9S - Intercardinal Brambles___
+**Intercardinal Brambles**
 
-wms0sgMAAP/gvwoA4L8KoPUNAOC/CqD1DQCg9Q3gvwoAoPUNoP4KAKD+CuC2DQCg/grgtg0A4LYNoP4KAOC2DRxFOVMgLSBJbnRlcmNhcmRpbmFsIEJyYW1ibGVz
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AbID_8CaDADAmgzf2gHf2gHg2gHf2gHg2gHg2gHf2gHg2gGfnAGfnAGgnAGfnAGgnAGgnAGfnAGgnAEWSW50ZXJjYXJkaW5hbCBCcmFtYmxlcw.q7jGYw
 
-___E9S - Mith-Shara Brambles___
+**Mith-Shara Brambles**
 
-wms0sgMAAP/unQwAxvgJqrsOAOybDOSbDADIvw6w9wkAzJgMjLMLAIawC9SGDQCcsguMhQ0AsIUNvrMLAPr/DBlFOVMgLSBNaXRoLVNoYXJhIEJyYW1ibGVz
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AbID_6yZDACInAzCBMGjAv6hAhu4AsCjAvuhArsDn2aBbKht62nga6hp7WXyYxNNaXRoLVNoYXJhIEJyYW1ibGVz.msyxYw
 
-_Eden's Promise: Litany (Savage)_
+# Eden's Promise: Litany (Savage)
 
-___E10S - Protean Position Waymarkers___
+**Protean Position Waymarkers**
 
-wms0swMAAP/AmgwAgOIJgNMOAMCaDMCaDACA0w6A4gkAwJoMkLAKAJCwCvCEDgCQsArwhA4A8IQOkLAKAPCEDiJFMTBTIC0gUHJvdGVhbiBQb3NpdGlvbiBXYXltYXJrZXJz
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AbMD_8CaDADAmgwAv7gCwLgCAADAuAK_uAIAr-oBr-oBsOoBr-oBsOoBsOoBr-oBsOoBG1Byb3RlYW4gUG9zaXRpb24gV2F5bWFya2Vycw.68FxbQ
 
-_Eden's Promise: Anamorphosis (Savage)_
+# Eden's Promise: Anamorphosis (Savage)
 
-___E11S - Braindead Markers___
+**Braindead Markers**
 
-wms0tAMAAP/AmgwAoP4K4LYNAMCaDMCaDADgtg2g/goAwJoM2I8NAKilC9iPDQDYjw2opQsA2I8NqKULAKilCxhFMTFTIC0gQnJhaW5kZWFkIE1hcmtlcnM=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AbQD_8CaDADAmgwAn5wBoJwBAACgnAGfnAEAmHWXdZh1mHWXdZh1l3WXdRFCcmFpbmRlYWQgTWFya2Vycw.IATv2w
 
-_Eden's Promise: Eternity (Savage)_
+# Eden's Promise: Eternity (Savage)
 
-___E12S - Bilibili/Cross Lions___
+**Bilibili/Cross Lions**
 
-wms0tQMAAP8A8JMJj7AKoJwB8JMJ75MJAPCTCc/3B5+cAfCTCe+TCeBd8JMJz/EJ4F3wkwmPtgjfXfCTCY+2CN9d8JMJz/EJG0UxMlMgLSBCaWxpYmlsaS9Dcm9zcyBMaW9ucw==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AbUD_wDwkwnvkwkAn5wBoJwBAACgnAGfnAEA4F3fXeBd4F3fXeBd313fXRRCaWxpYmlsaS9Dcm9zcyBMaW9ucw.STdQJA
 
-___E12S - Line Strat___
+**Line Strat**
 
-wms0tQMAAP/3AvCTCee4C46nAvCTCf2PCZ0B8JMJ/eAGn6oC8JMJj5gJ8ALwkwnXogpI8JMJ584JhwHwkwnd3wgZ8JMJr/4HEUUxMlMgLSBMaW5lIFN0cmF0
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AbUD_8kB8JMJ84wJrQHzqwLYqAKJAyz2qwLVqAKbC7oE45UBkgLzQUKWLbABxI4BCkxpbmUgU3RyYXQ.x-9DHQ
 
-___E12S - Full Uptime Lions___
+**Full Uptime Lions**
 
-wms0tQMAAP/fWvCTCY2gCoVb8JMJk4UIxI4B8JMJ4YUHppAB8JMJnaILtyvwkwm5vwn6ZfCTCf+WCvZi8JMJh5EI+yzwkwmZ5ggYRTEyUyAtIEZ1bGwgVXB0aW1lIExpb25z
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AbUD_9Aa8JMJ_5MJr3WNjAHVdeyOAfRzno4C1nWdjgKHRrkrqkv_ggGmSPiCActH5i0RRnVsbCBVcHRpbWUgTGlvbnM.fZhD-g
 
-_the Cloud Deck (Extreme)_
+# the Cloud Deck (Extreme)
 
-___The Cloud Deck (Diamond Weapon) - Limit Cuts in Corners___
+**Limit Cuts in Corners**
 
-wms0twMAAP+U4gkA+pAM1NMOAIKQDPzhCQC4pgy40w4A4KcMvv0KAKznCdS3DQDY5Qn4/QoA6s4O+rYNALzODjdUaGUgQ2xvdWQgRGVjayAoRGlhbW9uZCBXZWFwb24pIC0gTGltaXQgQ3V0cyBpbiBDb3JuZXJz
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AbcD_-iaDACgmgzTuAKlCey4Ap0K67gCmAzQuALADamdAfOyAuycAce0Au-cAcq0ApKcAZy0AhVMaW1pdCBDdXRzIGluIENvcm5lcnM.mbHp3g
 
-_Dragonsong's Reprise (Ultimate)_
+# Dragonsong's Reprise (Ultimate)
 
-___DSR - Phase 1 Knights___
+**NAUR Phase 1**
 
-wms0yAMAAP/Kuw0A7PgM4PIMALS1Dbi9CwC2tw3SgAsArPEM/v8KAMC/C6DECwCA+gr+9wwA7P4KsL4NAMq2CxVEU1IgLSBQaGFzZSAxIEtuaWdodHM=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AcgD__qYDACUmQzTZuAynTCUau4zwmnUaIQz1WnpNucv1WeoN5Vq1mnvNgxOQVVSIFBoYXNlIDE.i29NOg
 
-___DSR - Phase 2 Colors___
+**NAUR Phase 2**
 
-wms0yAMAAP+AmgwApPAJnu0NAOLGCs7DDgDilwzY8Q0A+PANgJkMAOjKDtrFCgCE6w2k8gkAjJoMxscKAM7MChREU1IgLSBQaGFzZSAyIENvbG9ycw==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AcgD_9CcDACwlgyPAqeQAfbKAZPOAaiSAZAEjMUByMcBjwLImAH3ygGSzgHHlgGQBOvJAYXFAQxOQVVSIFBoYXNlIDI.6bv1eg
 
-___NAUR Phase 1___
+**Phase 1 Knights**
 
-wms0yAMAAP+msgsA9MsM3OgLAKiDDejMDADWgg3OgQ0AmMwMpK8LAKriC5LpCwC+sQui0AwA/q4L0IINAKTiCwxOQVVSIFBoYXNlIDE=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AcgD_5ifDADcmAyynAGQYMhT2JwB32HangHFngHQWJmfAZtZ91rbngHmWO-ZAZifAZFiD1BoYXNlIDEgS25pZ2h0cw.NS0MQQ
 
-___NAUR Phase 2___
+**Phase 2 Colors**
 
-wms0yAMAAP/AmgwAiIYLxucNAJzICviuDQDAmgzc4Q0A+N0NwJoMAPiuDdjRCgDC5A2IhgsAwJoM5NIKAKrRCgxOQVVSIFBoYXNlIDI=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AcgD__iaDADGnQx3oa0CptIB49YB1qgC4wXg1gGy0wH3AaKtAp3VAb7NAdOoArkDsdMB99ABDlBoYXNlIDIgQ29sb3Jz.IU_BbA
 
-_the Minstrel's Ballad: Zodiark's Fall_
+# the Minstrel's Ballad: Zodiark's Fall
 
-___Zodiark's Fall - Safespot for Snakes___
+**Safespot for Snakes**
 
-wms04QMAAP/AmgwAoP4KoPUNAMCaDMCaDACg9Q3gvwoAwJoM5L8KANLACqD1DQDgvwqg9Q0AoPUN4L8KAKD1DSRab2RpYXJrJ3MgRmFsbCAtIFNhZmVzcG90IGZvciBTbmFrZXM=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AeED_8CaDADAmgwAn5wB4NoBAADg2gHf2gEA29oB7dkB4NoB39oB4NoB4NoB39oB4NoBE1NhZmVzcG90IGZvciBTbmFrZXM._EvXhQ
 
-___Zodiark's Fall - Meteor sides & Snakes Safe A+C___
+**Meteor sides & Snakes Safe A+C**
 
-wms04QMAAP/clwwA9IsL4PUNALKYDKibDADqpQ3ovgoAvpsM4r4KAKTDCuL1DQCGwQr0+g0A1vUNiLwKAJL0DS9ab2RpYXJrJ3MgRmFsbCAtIE1ldGVvciBzaWRlcyAmIFNuYWtlcyBTYWZlIEErQw==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AeED_76bDACumwzhA7mPAaLaAfsCFbyKAdXcARDb3AGJ2AGk2gGn2gG23wGo2gG13wHk2AEeTWV0ZW9yIHNpZGVzICYgU25ha2VzIFNhZmUgQStD.TtA1tA
 
-___Zodiark's Fall - Meteors___
+**Meteors**
 
-wms04QMAAP/0ugoA/L4K8vUNAPa/CuS+CgCa9Q2E9g0AuPUNlpsMAIK8Csj2DQD0nAzUwQoArJkMkJ8MAPLxDRhab2RpYXJrJ3MgRmFsbCAtIE1ldGVvcnM=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AeED_96YDADemAzp3QHh2QGU3QHn2AH52QG83AGm3QHa3AG4AtvcAerdAZYEidcBTrIGlNkBB01ldGVvcnM.-rIH4g
 
-_the Minstrel's Ballad: Hydaelyn's Call_
+# the Minstrel's Ballad: Hydaelyn's Call
 
-___Hydaelyn's Call - Group stack markers + Lightwave safe spots___
+**Group stack markers + Lightwave safe spots**
 
-wms05AMAAH+A1g0AgN8KgNYNAIDWDYDfCgCA1g2A3woAgN8KsMwLAMCaDNDoDADAmgzAmgwA0OgMPEh5ZGFlbHluJ3MgQ2FsbCAtIEdyb3VwIHN0YWNrIG1hcmtlcnMgKyBMaWdodHdhdmUgc2FmZSBzcG90cw==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AeQDf8CaDADAmgzAuwG_uwHAuwHAuwG_uwHAuwG_uwG_uwGPTgCQTgAAkE4qR3JvdXAgc3RhY2sgbWFya2VycyArIExpZ2h0d2F2ZSBzYWZlIHNwb3Rz.wSdmAQ
 
-___Hydaelyn's Call - Crystals & Water Safe spots___
+**Crystals & Water Safe spots**
 
-wms05AMAAP/0mQwAvo0KjOUKAN7hCoLGDQDi8QqcmQwA7KEO/LwLAJSaDNDxDACylQz+7QoAmu4NgsINAPDpDS1IeWRhZWx5bidzIENhbGwgLSBDcnlzdGFscyAmIFdhdGVyIFNhZmUgc3BvdHM=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AeQD_8iVDADUlwysBJWKAruwAfW1AbqwAfGlAdQDmIoCy1jAAohcoQLJpwHG1gG6rAGc0gEbQ3J5c3RhbHMgJiBXYXRlciBTYWZlIHNwb3Rz.vA1m3Q
 
-_the Minstrel's Ballad: Endsinger's Aria_
+# the Minstrel's Ballad: Endsinger's Aria
 
-___Endsinger's Aria - Knockback Markers___
+**Knockback Markers**
 
-wms05gMAAP/IvQoAyL0KuPcNAMi9Crj3DQC49w3IvQoAuPcNspALALKQC86kDQCykAvOpA0AzqQNspALAM6kDSRFbmRzaW5nZXIncyBBcmlhIC0gS25vY2tiYWNrIE1hcmtlcnM=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AeYD_8CaDADAmgz33AH33AH43AH33AH43AH43AH33AH43AGNigGNigGOigGNigGOigGOigGNigGOigERS25vY2tiYWNrIE1hcmtlcnM.a23g0Q
 
-___Endsinger's Aria - Fatalism points and Despair Unforgotten spread spots___
+**Fatalism points and Despair Unforgotten spread spots**
 
-wms05gMAAH+IygoAiMoKwOwNAIjKCsDsDQDA7A3gvwoAwOwN0PEJAMCaDLDDDgDAmgzAmgwAwJoMR0VuZHNpbmdlcidzIEFyaWEgLSBGYXRhbGlzbSBwb2ludHMgYW5kIERlc3BhaXIgVW5mb3Jnb3R0ZW4gc3ByZWFkIHNwb3Rz
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AeYDf8CaDACkmwy30AGb0QGA0gGb0QGA0gGc0QHf2gGc0QHvqAJj8KgCYwBjNEZhdGFsaXNtIHBvaW50cyBhbmQgRGVzcGFpciBVbmZvcmdvdHRlbiBzcHJlYWQgc3BvdHM.lz_XZA
 
-_Asphodelos: The First Circle (Savage)_
+# Asphodelos: The First Circle (Savage)
 
-___P1S - Chain Positions___
+**Chain Positions**
 
-wms06wMAAP+g/goAoP4K4LYNAKD+CuC2DQDgtg2g/goA4LYNwJoMAIDcC4DZDADAmgzAmgwAgNkMgNwLAMCaDBVQMVMgLSBDaGFpbiBQb3NpdGlvbnM=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AesD_8CaDADAmgyfnAGfnAGgnAGfnAGgnAGgnAGfnAGgnAEAvz7APgAAwD6_PgAPQ2hhaW4gUG9zaXRpb25z.gIkgvQ
 
-___P1S - Chain Positions (JP)___
+**Chain Positions (JP)**
 
-wms06wMAAP/AmgwAgNwLgNkMAMCaDMCaDACA2QyA3AsAwJoMoP4KAKD+CuC2DQCg/grgtg0A4LYNoP4KAOC2DRpQMVMgLSBDaGFpbiBQb3NpdGlvbnMgKEpQKQ==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AesD_8CaDADAmgwAvz7APgAAwD6_PgCfnAGfnAGgnAGfnAGgnAGgnAGfnAGgnAEUQ2hhaW4gUG9zaXRpb25zIChKUCk.T4wFOQ
 
-_Asphodelos: The Second Circle (Savage)_
+# Asphodelos: The Second Circle (Savage)
 
-___P2S - Kampeos Harma positions___
+**Kampeos Harma positions**
 
-wms07QMAAP+Y1wroB5jXCujdDegHmNcK6N0N6Afo3Q2Y1wroB+jdDcCaDACg/grgtg0AwJoMwJoMAOC2DaD+CgDAmgwdUDJTIC0gS2FtcGVvcyBIYXJtYSBwb3NpdGlvbnM=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AO0D_5jXCugHmNcK6N0N6AeY1wro3Q3oB-jdDZjXCugH6N0NwJoMAKD-CuC2DQDAmgzAmgwA4LYNoP4KAMCaDBdLYW1wZW9zIEhhcm1hIHBvc2l0aW9ucw.ZGamkQ
 
-___P2S - Standard___
+**Standard**
 
-wms07QMAAP/AmgwAoP4K4LYNAMCaDMCaDADgtg2g/goAwJoMoP4K6Aeg/grgtg3oB6D+CuC2DegH4LYNoP4K6Afgtg0OUDJTIC0gU3RhbmRhcmQ=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AO0D_8CaDACg_grgtg0AwJoMwJoMAOC2DaD-CgDAmgyg_groB6D-CuC2DegHoP4K4LYN6Afgtg2g_groB-C2DQhTdGFuZGFyZA.XJoy3A
 
-_Asphodelos: The Third Circle (Savage)_
+# Asphodelos: The Third Circle (Savage)
 
-___P3S - Black & White Fires + Phase 2 Eyes___
+**Black & White Fires + Phase 2 Eyes**
 
-wms07wMAAP/gvAsA4LwLoPgMAOC8C6D4DACg+AzgvAsAoPgMwJoMAOC8C6D4DADAmgzAmgwAoPgM4LwLAMCaDChQM1MgLSBCbGFjayAmIFdoaXRlIEZpcmVzICsgUGhhc2UgMiBFeWVz
+https://sourpuh.github.io/waymarkstudio?preset=wms1.Ae8D_8CaDADAmgzfXd9d4F3fXeBd4F3fXeBdAN9d4F0AAOBd310AIkJsYWNrICYgV2hpdGUgRmlyZXMgKyBQaGFzZSAyIEV5ZXM.-2HddQ
 
-___P3S - Black & White Fires + Phase 2 Eyes + Elmo Party Stack___
+**Black & White Fires + Phase 2 Eyes + Elmo Party Stack**
 
-wms07wMAAP+0mgwAiPEJyMMOAKaoDPzVCwDGgwu+8gkApJwM8JoMAIS3C777DADamQzKmQwAyPgMhLwLAO6aDDtQM1MgLSBCbGFjayAmIFdoaXRlIEZpcmVzICsgUGhhc2UgMiBFeWVzICsgRWxtbyBQYXJ0eSBTdGFjaw==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.Ae8D_4SbDADotAtP38MBxKgCvnOHRaExxagCvGcTnAK6YPJkuQHgwwH_XoZmNUJsYWNrICYgV2hpdGUgRmlyZXMgKyBQaGFzZSAyIEV5ZXMgKyBFbG1vIFBhcnR5IFN0YWNr.yV26lw
 
-_Asphodelos: The Fourth Circle (Savage)_
+# Asphodelos: The Fourth Circle (Savage)
 
-___P4S - Standard___
+**Standard**
 
-wms08QMAAP/AmgwAoIEK4LMOAMCaDMCaDADgsw6ggQoAwJoMgNwLAIDcC4DZDACA3AuA2QwAgNkMgNwLAIDZDA5QNFMgLSBTdGFuZGFyZA==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AfED_8CaDADAmgwAn5kCoJkCAACgmQKfmQIAvz6_PsA-vz7APsA-vz7APghTdGFuZGFyZA.8VMNhA
 
-___P4S - JP Orbs___
+**JP Orbs**
 
-wms08QMAAP/2mgwAsLAK9IQOAPiZDOyaDAD8gw72rgoA1pkM9vMLAK6iC/CRDQCS8gvSwgwAso8N0KQLAKLBDA1QNFMgLSBKUCBPcmJz
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AfED__SZDACWmgyCAeXpAYDrAR145ukB_eoBP_0l53f8d4Mo3iicdaN1jCcHSlAgT3Jicw.hBhO3A
 
-___P4S - Phase 2 - Markers for Akanthai: Act 2 potisons___
+**Phase 2 - Markers for Akanthai: Act 2 potisons**
 
-wms08QMAAP/gtg0A8JAKkKQOAOC2DaD+CgCQpA7wkAoAoP4K0OsLAKCBCuCzDgDQ6wuwyQwA4LMOoIEKALDJDDRQNFMgLSBQaGFzZSAyIC0gTWFya2VycyBmb3IgQWthbnRoYWk6IEFjdCAyIHBvdGlzb25z
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AfED_8CaDADAmgygnAHPiQLQiQKgnAGfnAHQiQLPiQKfnAHvLp-ZAqCZAu8u8C6gmQKfmQLwLi5QaGFzZSAyIC0gTWFya2VycyBmb3IgQWthbnRoYWk6IEFjdCAyIHBvdGlzb25z.kb4XeA
 
-___P4S - Phase 2 - Akanthai: Act 2 Melee Uptime___
+**Phase 2 - Akanthai: Act 2 Melee Uptime**
 
-wms08QMAAP/IwQwAoP4K4LYNAMjBDLjzCwDgtg2g/goAuPML0OsLAKCBCuCzDgDQ6wuwyQwA4LMOoIEKALDJDCxQNFMgLSBQaGFzZSAyIC0gQWthbnRoYWk6IEFjdCAyIE1lbGVlIFVwdGltZQ==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AfED_8CaDADAmgyIJ5-cAaCcAYgnhyegnAGfnAGHJ-8un5kCoJkC7y7wLqCZAp-ZAvAuJlBoYXNlIDIgLSBBa2FudGhhaTogQWN0IDIgTWVsZWUgVXB0aW1l.tDjZ5w
 
-___P4S - Phase 2 - Kichiro Strat___
+**Phase 2 - Kichiro Strat**
 
-wms08QMAAP+YwgwA3vsKgrcNAKrCDLzwCwDstQ28/QoA9PELyu4NAJ7FCsbxDQDM8g36wwoAvPMNzMMKAM7GCh1QNFMgLSBQaGFzZSAyIC0gS2ljaGlybyBTdHJhdA==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AfED_8iaDACsnAzQJ82gAbqcAf4liyrAmQGLnQG3KoLUAY3XAf7WAaDWAc3WAZDXAfvWAd3VARdQaGFzZSAyIC0gS2ljaGlybyBTdHJhdA.RYxXew
 
-_Storm's Crown (Extreme)_
+# Storm's Crown (Extreme)
 
-___Storm's Crown (Extreme) - Clocks___
+**Clocks**
 
-wms0MAQAAP/AmgwAgOIJgNMOAMCaDMCaDACA0w6A4gkAwJoMwJcNAMCdC8CXDQDAlw3AnQsAwJcNwJ0LAMCdCyBTdG9ybSdzIENyb3duIChFeHRyZW1lKSAtIENsb2Nrcw==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ATAE_8CaDADAmgwAv7gCwLgCAADAuAK_uAIAgH3_fIB9gH3_fIB9_3z_fAZDbG9ja3M.mPXdpA
 
-___Storm's Crown (Extreme) - Nukemaru___
+**Nukemaru**
 
-wms0MAQAAF/AmgwAkLAK8IQOAMCaDMCaDADwhA6QsAoAwJoM2I8NAKilC6ilCwDYjw0iU3Rvcm0ncyBDcm93biAoRXh0cmVtZSkgLSBOdWtlbWFydQ==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ATAEX8CaDADAmgwAr-oBsOoBAACw6gGv6gEAmHWXdZd1mHUITnVrZW1hcnU.4x0Pjw
 
-___Storm's Crown (Extreme) - Cardinal and Playstation Marks___
+**Cardinal and Playstation Marks**
 
-wms0MAQAAP/okwwAmM4KusUNANCBDLChDADUzw3q3AoA0IEMrtoMAKjMC5LVDAC44gzIzgsA1NwMmM8LAJ7ICzhTdG9ybSdzIENyb3duIChFeHRyZW1lKSAtIENhcmRpbmFsIGFuZCBQbGF5c3RhdGlvbiBNYXJrcw==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ATAE_5KRDAD2jgzWAt3AAai0AaUNnhDewAGntAGlDZxJzUKARMJTyULeTflB10YeQ2FyZGluYWwgYW5kIFBsYXlzdGF0aW9uIE1hcmtz.MPgv-w
 
-_Another Sil'dihn Subterrane_
+# Another Sil'dihn Subterrane
 
-___Another Sil'dihn Subterrane Savage & Normal - Boss 1 - Silkie (Hector Guide)___
+**Boss 1 - Silkie (Hector Guide)**
 
-wms0MwQAAP/39iiuvzn1sBSHrieuvzmd+RKz8iiuvzmVshG1tSquvzn99RL3kyiuvznD2hPXlCiuvznJlhLTzSmuvzmhmBKx0Cmuvzn72hNMQW5vdGhlciBTaWwnZGlobiBTdWJ0ZXJyYW5lIFNhdmFnZSAmIE5vcm1hbCAtIEJvc3MgMSAtIFNpbGtpZSAoSGVjdG9yIEd1aWRlKQ==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ATME_9_xKK6_OcXxEpcFr78B2MMB1wdTsL8B1cMBtwToXf1oiF38WvNbpFnRXrVpHkJvc3MgMSAtIFNpbGtpZSAoSGVjdG9yIEd1aWRlKQ.xuf3kw
 
-___Another Sil'dihn Subterrane Savage & Normal - Boss 2 - Gladiator of Sil'dihn (Hector Guide)___
+**Boss 2 - Gladiator of Sil'dihn (Hector Guide)**
 
-wms0MwQAAP+ZowTYzD+PmiKVkgPYzD/xiCHtogTYzD+B+x+XtQXYzD+1iSG9+AHYzD/dryP//wHYzD/P5R6zxQbYzD+35B6xxQbYzD+zmiNbQW5vdGhlciBTaWwnZGlobiBTdWJ0ZXJyYW5lIFNhdmFnZSAmIE5vcm1hbCAtIEJvc3MgMiAtIEdsYWRpYXRvciBvZiBTaWwnZGlobiAoSGVjdG9yIEd1aWRlKQ==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ATME__eeBNjMP4uKIaEEg5AB4owBmgH1A4qPAZ-WAVa6pgLRpQL4ngK8pAK7pgLUpQK5pgKnkAItQm9zcyAyIC0gR2xhZGlhdG9yIG9mIFNpbCdkaWhuIChIZWN0b3IgR3VpZGUp.lAPxGA
 
-___Another Sil'dihn Subterrane Savage & Normal - Boss 3 - Shadowhunter Zeless Gah (JP Banishment)___
+**Boss 3 - Shadowhunter Zeless Gah (JP Banishment)**
 
-wms0MwQAAF/soCOQiEGjmg+MjSWQiEGf6QzwpSOQiEGHuwr0uyGQiEHd5wz+vyKQiEHRpA6GgiSQiEG54gteQW5vdGhlciBTaWwnZGlobiBTdWJ0ZXJyYW5lIFNhdmFnZSAmIE5vcm1hbCAtIEJvc3MgMyAtIFNoYWRvd2h1bnRlciBaZWxlc3MgR2FoIChKUCBCYW5pc2htZW50KQ==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ATMEX8CkI5CIQdXqDNMDza8CzOgBtgGwAc6vAsvoAfgCwWT7uQHGXZyIATBCb3NzIDMgLSBTaGFkb3dodW50ZXIgWmVsZXNzIEdhaCAoSlAgQmFuaXNobWVudCk.gBMqww
 
-_Abyssos: The Fifth Circle (Savage)_
+# Abyssos: The Fifth Circle (Savage)
 
-___P5S - Standard___
+**Standard**
 
-wms0OgQAAP/Amgy/zySQrQvwhw2/zyTAmgzAmgy/zyTwhw2QrQu/zyTAmgzo3Q2/zySY1wro3Q2/zyTo3Q2Y1wq/zyTo3Q2Y1wq/zySY1woOUDVTIC0gU3RhbmRhcmQ=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AToE_8CaDL_PJMCaDACvbbBtAACwba9tAKjDAafDAajDAajDAafDAajDAafDAafDAQhTdGFuZGFyZA.LYuRJQ
 
-___P5S - Quadrants___
+**Quadrants**
 
-wms0OgQAAP/Amgy/zyTgvwqg9Q2/zyTAmgzSmgy/zySg9Q3gvwq/zyTAmgzAnQu/zyTAnQvAlw2/zyTAnQvAlw2/zyTAlw3AnQu/zyTAlw0PUDVTIC0gUXVhZHJhbnRz
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AToE_8CaDL_PJMCaDADf2gHg2gEAEuDaAd_aAQD_fP98gH3_fIB9gH3_fIB9CVF1YWRyYW50cw.JSwNhQ
 
-_Abyssos: The Sixth Circle (Savage)_
+# Abyssos: The Sixth Circle (Savage)
 
-___P6S - Box Setup___
+**Box Setup**
 
-wms0PAQAAP/OmwwAiv8KtrcNAKqYDOSZDACOtw2i/QoA1JkM4rUNAKj/CtC2DQDGtA3Y/AoAzLUN4v0KAKyACw9QNlMgLSBCb3ggU2V0dXA=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ATwE_4iaDACMmwzGAYGcAa6dAeECI4KcAeWcAbcB2psB45sByJwBupkBr50BwJoBpZwB35oBCUJveCBTZXR1cA.7i_9rw
 
-___P6S - Diamond Limit Cut___
+**Diamond Limit Cut**
 
-wms0PAQAAP/AmgwAxPUJ8IQOAMCaDMCaDAC8vw6QsAoAwJoM+LQLAKD+CoiADQCg/gr4tAsA4LYNiIANAOC2DRdQNlMgLSBEaWFtb25kIExpbWl0IEN1dA==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ATwE_8CaDADAmgwA-6QCsOoBAAD8pAKv6gEAx2WfnAHIZZ-cAcdloJwByGWgnAERRGlhbW9uZCBMaW1pdCBDdXQ.1MP8zg
 
-___P6S - Diamond + Timer Strat Marker___
+**Diamond + Timer Strat Marker**
 
-wms0PAQAAP+Yzg0AmNQLmM4NAOjgDOjmCgDo4Azo5goAmNQLoPgMAIDfCqD4DACA1g3gvAsAgNYN4LwLAIDfCiJQNlMgLSBEaWFtb25kICsgVGltZXIgU3RyYXQgTWFya2Vy
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ATwE_8CaDADAmgzYswGnRtizAahG17MBqEbXswGnRuBdv7sB4F3AuwHfXcC7Ad9dv7sBHERpYW1vbmQgKyBUaW1lciBTdHJhdCBNYXJrZXI.ighSUg
 
-_Abyssos: The Seventh Circle (Savage)_
+# Abyssos: The Seventh Circle (Savage)
 
-___P7S - Braindead Purgation___
+**Braindead Purgation**
 
-wms0PgQAAP/k+Q0A8JAKnPAOAKjVCpzwDgCE3gvk+Q0AqKIMnLsKAPCQCuTECQCo1QrkxAkAhN4LnLsKAKiiDBlQN1MgLSBCcmFpbmRlYWQgUHVyZ2F0aW9u
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AT4E_8CaDADMmQuk3wHbiAHc1QKjRNzVArhEpN8B3IgBo98B24gB29UCo0Tb1QK4RKPfAdyIARNCcmFpbmRlYWQgUHVyZ2F0aW9u.S_JCpQ
 
-_Abyssos: The Eighth Circle (Savage)_
+# Abyssos: The Eighth Circle (Savage)
 
-___P8S - Standard___
+**Standard**
 
-wms0QAQAAP/AmgwAkLAK8IQOAMCaDMCaDADwhA6QsAoAwJoM4LYNAKD+CuC2DQDgtg2g/goA4LYNoP4KAKD+Cg5QOFMgLSBTdGFuZGFyZA==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AUAE_8CaDADAmgwAr-oBsOoBAACw6gGv6gEAoJwBn5wBoJwBoJwBn5wBoJwBn5wBn5wBCFN0YW5kYXJk.4iHOuQ
 
-___P8S - High Concept___
+**High Concept**
 
-wms0QAQAAP+2rA4AtIcKiK8OAMCnDo6OCgC6pw6y6AwAqsgL0uYKAMTtCbLrCQDmiQuy+goA4vUJqOkMAIaeChJQOFMgLSBIaWdoIENvbmNlcHQ=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AUAE_5yNDADCigyanwKNgwLsoQL-nAKN_wH4nAKWW5dCyaYB_ZwC6aEC24AB6ZIB35QCjFy77AEMSGlnaCBDb25jZXB0.P5Sv_w
 
-___P8S - Phase 2 (PF-consistent)___
+**Phase 2 (PF-consistent)**
 
-wms0QAQAAPvSyQ4ArukJqsEOAMLFDtSaDADy/Ar29QkA2PgK4osLALb5Ce7xCQCMkwvg9AkAqL8OHVA4UyAtIFBoYXNlIDIgKFBGLWNvbnNpc3RlbnQp
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AUAE--CdDAC4lwzyqwKJrgLKowKKrgKLA8WaAemnAt-eAf2RAYGeAvGrAquEAf-oAvCnAhdQaGFzZSAyIChQRi1jb25zaXN0ZW50KQ._Ixfyw
 
-_Mount Ordeals (Extreme)_
+# Mount Ordeals (Extreme)
 
-___Mount Ordeals (Extreme)___
+**Standard**
 
-wms0SAQAAP/AmgwA4L8KoPUNAMCaDMCaDACg9Q3gvwoAwJoM8IcNAJCtC/CHDQDwhw2QrQsA8IcNkK0LAJCtCxdNb3VudCBPcmRlYWxzIChFeHRyZW1lKQ==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AUgE_8CaDADAmgwA39oB4NoBAADg2gHf2gEAsG2vbbBtsG2vbbBtr22vbQhTdGFuZGFyZA.trNKnw
 
-_the Omega Protocol (Ultimate)_
+# the Omega Protocol (Ultimate)
 
-___NAUR___
+**NAUR**
 
-wms0YgQAAP/AmgwAxMUKvO8NAMCaDMCaDAC87w3ExQoAwJoMmLANAOiEC5iwDQCYsA3ohAsAmLAN6IQLAOiECwROQVVS
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AWIE_8CaDADAmgwA-9QB_NQBAAD81AH71AEA2JUB15UB2JUB2JUB15UB2JUB15UB15UBBE5BVVI.HC1x8w
 
-_the Voidcast Dais (Extreme)_
+# the Voidcast Dais (Extreme)
 
-___The Voidcast Dais (Extreme)___
+**Standard**
 
-wms0dQQAAP/kmAw6nL0KhvwNOoSXDKCWDDyM8w26wgo8hJoMxPELOqDwC/DCDDzm8AuSwgw8xsIM7PILOtrCDBtUaGUgVm9pZGNhc3QgRGFpcyAoRXh0cmVtZSk=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AHUE_-SYDDqcvQqG_A06hJcMoJYMPIzzDbrCCjyEmgzE8Qs6oPAL8MIMPObwC5LCDDzGwgzs8gs62sIMCFN0YW5kYXJk.rBx3fA
 
-_Anabaseios: The Ninth Circle (Savage)_
+# Anabaseios: The Ninth Circle (Savage)
 
-___P9S - Clock - Letters on inner circle___
+****Clock - Letters on inner circle**
 
-wms0fAQAAP/AmgwAwJ0LwJcNAMCaDMCaDADAlw3AnQsAwJoMoP4KAKD+CuC2DQCg/grgtg0A4LYNoP4KAOC2DSVQOVMgLSBDbG9jayAtIExldHRlcnMgb24gaW5uZXIgY2lyY2xl
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AXwE_8CaDADAmgwA_3yAfQAAgH3_fACfnAGfnAGgnAGfnAGgnAGgnAGfnAGgnAEfQ2xvY2sgLSBMZXR0ZXJzIG9uIGlubmVyIGNpcmNsZQ.3jCnkg
 
-_Anabaseios: The Tenth Circle (Savage)_
+# Anabaseios: The Tenth Circle (Savage)
 
-___P10S - JP Markers___
+**JP Markers**
 
-wms0fgQAAP+imwwAsugK+pcNAL6aDNCaDACoyQ2enQsAspkM9tgMAPrfC9qXDQDuyA3SnQsAyMkNgNsLAK7cCxFQMTBTIC0gSlAgTWFya2Vycw==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AX4E_8yaDAD8mAxWybABrn3CAQSssAGtfTaqPoE5jn3yrwH5fMywAcs_zTwKSlAgTWFya2Vycw.4YGZXA
 
-___P10S - Hector___
+**Hector**
 
-wms0fgQAAP/0nAsA1PkN8poMAKL6DZyYDQCE+g3mmgwAjtgMxskLAJa6C8TuDADAuAvCogsApqEMspENAOikDA1QMTBTIC0gSGVjdG9y
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AX4E_8iaDACw2QzTfaSgASryoAHUfdSgAR6hAYFRmZ8B_FPvoAGFeIk46nbHNAZIZWN0b3I.9QYLHg
 
-_Anabaseios: The Eleventh Circle (Savage)_
+# Anabaseios: The Eleventh Circle (Savage)
 
-___P11S - Kindred___
+**Kindred**
 
-wms0gAQAAP/AmgwAsM8K8IcNAMCaDMCaDADQ5Q2QrQsAwJoMkKoNAPCKC9DoDADQ6AzwigsAkKoNlM0LAJTNCw5QMTFTIC0gS2luZHJlZA==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AYAE_8CaDADAmgwAj8sBsG0AAJDLAa9tANCPAc-PAZBOkE7PjwHQjwGrTatNB0tpbmRyZWQ.HmK4zA
 
-_Anabaseios: The Twelfth Circle (Savage)_
+# Anabaseios: The Twelfth Circle (Savage)
 
-___P12S - Phase 1 - Para 3___
+**Phase 1 - Para 3**
 
-wms0ggQAAP+g/goAoP4KoP4KALjzC6D+CgDIwQyg/goA4LYN4LYNAKD+CuC2DQC48wvgtg0AyMEM4LYNAOC2DRdQMTJTIC0gUGhhc2UgMSAtIFBhcmEgMw==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AYIE_8CaDADAmgyfnAGfnAGfnAGHJ5-cAYgnn5wBoJwBoJwBn5wBoJwBhyegnAGIJ6CcAaCcARBQaGFzZSAxIC0gUGFyYSAz.onL6hg
 
-___P12S - Phase 2 - Neverland Caloric___
+**Phase 2 - Neverland Caloric**
 
-wms0ggQAAP+48wsAwJ0LyMEMAMCdC8jBDADQ6wu48wsA0OsL+LQLAOjmCoiADQDo5gqIgA0AqKIM+LQLAKiiDCJQMTJTIC0gUGhhc2UgMiAtIE5ldmVybGFuZCBDYWxvcmlj
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AYIE_8CaDADIxAuHJ4cniCeHJ4gniCeHJ4gnx2XfXchl313IZeBdx2XgXRtQaGFzZSAyIC0gTmV2ZXJsYW5kIENhbG9yaWM.i_Xh3Q
 
-___P12S - Phase 2 - JP Strat (Mochi-bagel)___
+**Phase 2 - JP Strat (Mochi-bagel)**
 
-wms0ggQAAP/E7wsAqKULvMUMAKilC7zFDAC48wvE7wsAuPMLyMQLANDuCrjwDADQ7gq48AwAkKoMyMQLAJCqDCdQMTJTIC0gUGhhc2UgMiAtIEpQIFN0cmF0IChNb2NoaS1iYWdlbCk=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AYIE_8CaDACwzAv7Kocn_CqHJ_wqiCf7Kogn91XfXfhV3134VeBd91XgXSBQaGFzZSAyIC0gSlAgU3RyYXQgKE1vY2hpLWJhZ2VsKQ.A9sOKw
 
-___P12S - Phase 2 - Papan Caloric___
+**Phase 2 - Papan Caloric**
 
-wms0ggQAAP/AmgwA0O4KgNkMAJCtC8CaDADQ6wuA3AsAkK0LsM8KAJCtC9DlDQCQrQvAnQsAwJ0LwJcNAMCdCx5QMTJTIC0gUGhhc2UgMiAtIFBhcGFuIENhbG9yaWM=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AYIE_8CaDACQrQsAvz7APgAAwD6_PgCPywEAkMsBAP98zw-Afc8PF1BoYXNlIDIgLSBQYXBhbiBDYWxvcmlj.WOe0uw
 
-_Another Mount Rokkon (Savage)_
+# Another Mount Rokkon (Savage)
 
-___Another Mount Rokkon Savage & Normal - Boss 1___
+**Boss 1**
 
-wms0hAQAAP8AAOfdDajDAQC/mgwAAJfXCqfDAQC/mgyowwEA590NqMMBAJfXCqfDAQCX1wqnwwEA590NLUFub3RoZXIgTW91bnQgUm9ra29uIFNhdmFnZSAmIE5vcm1hbCAtIEJvc3MgMQ==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AYQE_wAAv5oMAKfDAajDAQAAqMMBp8MBAKjDAafDAajDAajDAafDAajDAafDAafDAQZCb3NzIDE.9xteGA
 
-___Another Mount Rokkon Savage & Normal - Sprite Room___
+**Sprite Room**
 
-wms0hAQAAHDitiIAusME4KoiAN1D8MQjAI+RAzJBbm90aGVyIE1vdW50IFJva2tvbiBTYXZhZ2UgJiBOb3JtYWwgLSBTcHJpdGUgUm9vbQ==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AYQEcOj3IgCUWYVBpuoDh03xnAGITaPqAwtTcHJpdGUgUm9vbQ.rer1rg
 
-___Another Mount Rokkon Savage & Normal - Boss 2___
+**Boss 2**
 
-wms0hAQAAP/AzySwbe/7ELD4JrBt/9IOwM8ksG2PqgzQpiKwbf/SDsDPJLBtv5EPsPgmsG3v+xDQpiKwbe/7ELD4JrBtj6oMLUFub3RoZXIgTW91bnQgUm9ra29uIFNhdmFnZSAmIE5vcm1hbCAtIEJvc3MgMg==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AYQE_8DPJLBt_9IOAO-oAvCoAgAA8KgC76gCAAC_PvCoAu-oAu-oAu-oAvCoAvCoAgZCb3NzIDI.TMtDqA
 
-___Another Mount Rokkon Savage & Normal - Boss 3___
+**Boss 3**
 
-wms0hAQAAP//tBjv5hePywHv6Rbv5hcA/7QY7+YXkMsBj4Aa7+YXAP+0GO/mF4ehAveTFu/mFwD/tBjv5heIoQKH1hrv5hcALUFub3RoZXIgTW91bnQgUm9ra29uIFNhdmFnZSAmIE5vcm1hbCAtIEJvc3MgMw==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AYQE__-0GO_mFwAAj8sBkMsBAACQywGPywEAAIehAoihAgAAiKECh6ECAAZCb3NzIDM.bInL5Q
 
-_the Abyssal Fracture (Extreme)_
+# the Abyssal Fracture (Extreme)
 
-___The Abyssal Fracture (Extreme) - Safespots for Visceral Whirl___
+**Safespots for Visceral Whirl**
 
-wms0kQQAAP+0lgsAqIgKkKwNAMaICr6XCwCUuA7WpA0A7LgOzP4JAJyTC8a5DgD4mAuI/gkAxJINwLUOAJq9DT1UaGUgQWJ5c3NhbCBGcmFjdHVyZSAoRXh0cmVtZSkgLSBTYWZlc3BvdHMgZm9yIFZpc2NlcmFsIFdoaXJs
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AZEE_-ibDADKoAyzhQGhmAKokAGDmAKphAHKlwLuiAGimAKbnQKtjQHenQLRhwHfnQL6cdiZAtCcARxTYWZlc3BvdHMgZm9yIFZpc2NlcmFsIFdoaXJs.2W51kg
 
-_Worqor Lar Dor (Extreme)_
+# Worqor Lar Dor (Extreme)
 
-___Worqor Lar Dor (Extreme) - Standard___
+**Standard**
 
-wms0rAQAAP+wzAsAsMwL0OgMALDMC7DMCwDQ6AzQ6AwA0OgM0O4KAOC/CrDGDQDgvwrQ8QkA4LwLsMMOAOC8CyNXb3Jxb3IgTGFyIERvciAoRXh0cmVtZSkgLSBTdGFuZGFyZA==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AawE_8CaDACY1AuPTucHkE7nB49OuJQBkE64lAHvqwG3lAHwqwG3lAHvqAK3F_CoArcXCFN0YW5kYXJk.vWKCMg
 
-_Everkeep (Extreme)_
+# Everkeep (Extreme)
 
-___Everkeep (Extreme) - Conga (Braindead)___
+**Conga (Braindead)**
 
-wms0sQQAAP/AmgwAmNcKwJoMAMjBDMjECwDQvwnAmgwA+KsOwJoMALDMC8CaDADgtg248AwA0L8JwJoMAJChDyZFdmVya2VlcCAoRXh0cmVtZSkgLSBDb25nYSAoQnJhaW5kZWFkKQ==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AbEE_8CaDACwsAwAl9kBAJgR91Xf8AIAyPsBAP9jALCGAfhV3_ACAODwAhFDb25nYSAoQnJhaW5kZWFkKQ.MyshBw
 
-_AAC Light-heavyweight M1 (Savage)_
+# AAC Light-heavyweight M1 (Savage)
 
-___M1S - Numbers for Sleepy Cats___
+**Numbers for Sleepy Cats**
 
-wms0ygQAAP/AmgwAoP4K4LYNAMCaDMCaDADgtg2g/goAwJoMoP4KALDMC+C2DQCwzAvgtg0A0OgMoP4KANDoDB1NMVMgLSBOdW1iZXJzIGZvciBTbGVlcHkgQ2F0cw==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AcoE_8CaDADAmgwAn5wBoJwBAACgnAGfnAEAn5wBj06gnAGPTqCcAZBOn5wBkE4XTnVtYmVycyBmb3IgU2xlZXB5IENhdHM.X-an9A
 
-___M1S___
+**M1S Color Pairs, clone numbers**
 
-wms0ygQAAP/AmgwAsMwL0OgMAMCaDMCaDADQ6AywzAsAwJoM4LYNAKD+CuC2DQDgtg2g/goA4LYNoP4KAKD+CgNNMVM=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AcoE_8CaDADAmgwAj06QTgAAkE6PTgCfnAGPTqCcAY9OoJwBkE6fnAGQTh5NMVMgQ29sb3IgUGFpcnMsIGNsb25lIG51bWJlcnM.HKasNA
 
-___M1S Color Pairs, clone numbers___
+**M1S Hector**
 
-wms0ygQAAP/AmgwAsMwL0OgMAMCaDMCaDADQ6AywzAsAwJoMoP4KALDMC+C2DQCwzAvgtg0A0OgMoP4KANDoDB5NMVMgQ29sb3IgUGFpcnMsIGNsb25lIG51bWJlcnM=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AcoE_8CaDADAmgwAn5wBoJwBAACgnAGfnAEAj06PTpBOj06QTpBOj06QTgpNMVMgSGVjdG9y.NgUFRg
 
-___M1S Hector___
+# AAC Light-heavyweight M2 (Savage)
 
-wms0ygQAAP/AmgwAoP4K4LYNAMCaDMCaDADgtg2g/goAwJoMsMwLALDMC9DoDACwzAvQ6AwA0OgMsMwLANDoDApNMVMgSGVjdG9y
+**Uptime Defamations**
 
-_AAC Light-heavyweight M2 (Savage)_
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AcwE8cCaDADAmgwAl3XPiQKXddCJApd16IQBmHXnhAGYdRJVcHRpbWUgRGVmYW1hdGlvbnM.Hzi93A
 
-___M2S - Uptime Defamations___
+**Standard/Clocks**
 
-wms0zAQAAPHAmgwAqKUL8JAKAKilC5CkDgCopQuonw0A2I8N2JULANiPDRhNMlMgLSBVcHRpbWUgRGVmYW1hdGlvbnM=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AcwE_8CaDADAmgwAr-oBsOoBAACw6gGv6gEAn5wBn5wBoJwBn5wBoJwBoJwBn5wBoJwBD1N0YW5kYXJkL0Nsb2Nrcw.eswguA
 
-___M2S - Standard/Clocks___
+**Outer/Centerstage**
 
-wms0zAQAAP/AmgwAkLAK8IQOAMCaDMCaDADwhA6QsAoAwJoMoP4KAKD+CuC2DQCg/grgtg0A4LYNoP4KAOC2DRVNMlMgLSBTdGFuZGFyZC9DbG9ja3M=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AcwE_8CaDADAmgwA_3yAfQAAgH3_fACfnAGfnAGgnAGfnAGgnAGgnAGfnAGgnAERT3V0ZXIvQ2VudGVyc3RhZ2U.QYu9Bw
 
-___M2S - Outer/Centerstage___
+# AAC Light-heavyweight M3 (Savage)
 
-wms0zAQAAP/AmgwAwJ0LwJcNAMCaDMCaDADAlw3AnQsAwJoMoP4KAKD+CuC2DQCg/grgtg0A4LYNoP4KAOC2DRdNMlMgLSBPdXRlci9DZW50ZXJzdGFnZQ==
+**Tagteam Safespots**
 
-_AAC Light-heavyweight M3 (Savage)_
+https://sourpuh.github.io/waymarkstudio?preset=wms1.Ac4E_8CaDADAmgwAr22wbQAAsG2vbQDfXd9d4F3fXeBd4F3fXeBdEVRhZ3RlYW0gU2FmZXNwb3Rz.rhYndg
 
-___M3S - Tagteam Safespots___
+# AAC Light-heavyweight M4 (Savage)
 
-wms0zgQAAP/AmgwAkK0L8IcNAMCaDMCaDADwhw2QrQsAwJoM4LwLAOC8C6D4DADgvAug+AwAoPgM4LwLAKD4DBdNM1MgLSBUYWd0ZWFtIFNhZmVzcG90cw==
+**Witch Hunt**
 
-_AAC Light-heavyweight M4 (Savage)_
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AdAE_8CaDADAmgwAn5wBoJwBAACgnAGfnAEAr22vbbBtr22wbbBtr22wbQpXaXRjaCBIdW50.gdKvNw
 
-___M4S - Witch Hunt___
+**Uptime Sunrise**
 
-wms00AQAAP/AmgwAoP4K4LYNAMCaDMCaDADgtg2g/goAwJoMkK0LAJCtC/CHDQCQrQvwhw0A8IcNkK0LAPCHDRBNNFMgLSBXaXRjaCBIdW50
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ANAE_-ypCwLoqgvQig0CnKoL4IoNAtKJDdSrCwL2ig3GnQsAlpUTupcNAJaVE7qXDQCKjxXGnQsAio8VDlVwdGltZSBTdW5yaXNl.rWL8JQ
 
-___M4S - Uptime Sunrise___
+# Futures Rewritten (Ultimate)
 
-wms00AQAAP/sqQsC6KoL0IoNApyqC+CKDQLSiQ3UqwsC9ooNxp0LAJaVE7qXDQCWlRO6lw0Aio8Vxp0LAIqPFRRNNFMgLSBVcHRpbWUgU3VucmlzZQ==
+**NAUR**
 
-_Futures Rewritten (Ultimate)_
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AdYE_8CaDADAmgwA48gB5MgBAADkyAHjyAEA348B348B4I8B348B4I8B4I8B348B4I8BBE5BVVI.gddSYA
 
-___NAUR___
+**LPDU**
 
-wms01gQAAP/AmgwA3NEKpOMNAMCaDMCaDACk4w3c0QoAwJoM4IoLAOCKC6CqDQDgigugqg0AoKoN4IoLAKCqDQROQVVS
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AdYE_8CaDADAmgwAn5wBoJwBAACgnAGfnAEAr22vbbBtr22wbbBtr22wbQRMUERV.3ypxMA
 
-___LPDU___
+# The Cloud of Darkness (Chaotic)
 
-wms01gQAAP/AmgwAoP4K4LYNAMCaDMCaDADgtg2g/goAwJoMkK0LAJCtC/CHDQCQrQvwhw0A8IcNkK0LAPCHDQRMUERV
+**Aurelia Brambles**
 
-_The Cloud of Darkness (Chaotic)_
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AdkE_8CaDAD0mwzb4QOXes7gA4N68OEDlHjv4QOYeufPAbM9hM8Bnz2A0gGwO7_PAcQ7EEF1cmVsaWEgQnJhbWJsZXM.4oTQDw
 
-___Aurelia Brambles___
+**CODCAR Brambles**
 
-wms02QQAAP/kuAgA3KELjvsPAPChC7D8DwCIlA3QuAgAjJYN2MoKAMDeC8TpDQDU3gvA7A0ApNcMgMsKALjXDBBBdXJlbGlhIEJyYW1ibGVz
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AdkE_8CaDADAmgyPywG_PpDLAb8-j8sBwD6QywHAPq_hBO8usOEE7y6v4QTwLrDhBPAuD0NPRENBUiBCcmFtYmxlcw.HJoCfg
 
-___CODCAR Brambles___
+# The Minstrel's Ballad: Sphene's Burden
 
-wms02QQAAP+wzwoAgNwL0OUNAIDcC7DPCgCA2QzQ5Q0AgNkMkLkHANDrC/D7EADQ6wuQuQcAsMkM8PsQALDJDA9DT0RDQVIgQnJhbWJsZXM=
+**Standard with Uptime Cardinals**
 
-_The Minstrel's Ballad: Sphene's Burden_
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AdsE_8CaDADAmgwAh6EC0IkCzw8AiKECz4kCzw-HoQKHoQKIoQKHoQKIoQKIoQKHoQKIoQIeU3RhbmRhcmQgd2l0aCBVcHRpbWUgQ2FyZGluYWxz.uHyatQ
 
-___Sphene's Burden - Standard with Uptime Cardinals___
+**P2 Afk Spots**
 
-wms02wQAAP/AmgwAuPkJkKQOAPCKDMCaDADIuw7wkAoA8IoMuPkJALj5Cci7DgC4+QnIuw4AyLsOuPkJAMi7DjBTcGhlbmUncyBCdXJkZW4gLSBTdGFuZGFyZCB3aXRoIFVwdGltZSBDYXJkaW5hbHM=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AdsE_66aDACEwAu3hwHDdrlBfe-BAe40k7kBvHe-hwG5d9RCBOqCAbY0lLkBtHcMUDIgQWZrIFNwb3Rz.9a6Zqg
 
-___Sphene's Burden - P2 Afk Spots___
+# the Occult Crescent: South Horn
 
-wms02wQAAP/2kgsAwMkK9NgLAIa/C76YCwDy9Aua4QoAwLcM7KENAMrICoLdDACIwAuYnQ0AuvQLwtMNALi3DB5TcGhlbmUncyBCdXJkZW4gLSBQMiBBZmsgU3BvdHM=
+**FOE/ABBA Demon Tablet**
 
-_the Occult Crescent: South Horn_
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AeQEd8C5Vc_bOvChLpBOj8sBAM-GA49Oj8sBj06QywEA0IYDkE6QywEVRk9FL0FCQkEgRGVtb24gVGFibGV0.ywPlDQ
 
-___FOE/ABBA Demon Tablet___
+**FOE/ABBA Dead Stars**
 
-wms05AQAAHfQh1bP2zrg1izAuVXP2zqgmyuw61TP2zrg1iyw61TP2zqA7S/AuVXP2zrAqDHQh1bP2zqA7S8VRk9FL0FCQkEgRGVtb24gVGFibGV0
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AeQE___TYb_3aoD5KwD_-QHSsAHxsAGA-gEAzLABxrABAID6AfWwAeSwAf_5AQDhsAHTsAETRk9FL0FCQkEgRGVhZCBTdGFycw.8ShHnA
 
-___FOE/ABBA Dead Stars___
+**Bridge Traps**
 
-wms05AQAAP//02G/92qA/ymto2C/92qOyCr/2V+/92qA+Suzo2C/92rGqS3/02G/92qA8y31hGO/92rkqS3/zWO/92qA+SvhhGO/92qsyCoTRk9FL0FCQkEgRGVhZCBTdGFycw==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AeQE_6-5O7-AaLiiJr-sBsfiAZ-ZAsfiAbDqAffPAsCsBsfiAb-sBpjyAZ-ZApjyAYD6AfjPAsCsBpjyAQxCcmlkZ2UgVHJhcHM.cXGwnA
 
-___Bridge Traps___
+**FOE/ABBA Marble Dragon**
 
-wms05AQAAP/v5UG/gGjwvyTP0j2/gGjwvyT/zjm/gGjA0iPvjDW/gGjwvyTv5UG/gGjQlCjP0j2/gGjQlCivvzm/gGiw8ijvjDW/gGjQlCgMQnJpZGdlIFRyYXBz
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AeQE_8-RKf_EZpCVE9OaAeGaAQDf2gGemgG5mgHAtQMA1JoB1JoBAODaAdmaAdSaAb-1AwAWRk9FL0FCQkEgTWFyYmxlIERyYWdvbg.88nmhA
 
-___FOE/ABBA Marble Dragon___
+**FOE Lockwards**
 
-wms05AQAAP+jrCr/xGau+hHPkSn/xGawuhGx9yf/xGbW+hGP3CX/xGaQlRP79if/xGbkrxTPkSn/xGbw7xSprCr/xGbkrxSPxyz/xGaQlRMWRk9FL0FCQkEgTWFyYmxlIERyYWdvbg==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AOQEd8C2Vr-EPb-9KsC5Vb-EPe-tKsC8VL-EPb-9KsC2VveCPZ-bK8C5VfeCPc-LK8C8VPeCPZ-bKw1GT0UgTG9ja3dhcmRz.BJOoUQ
 
-___FOE Lockwards___
+**FOE Magitaur**
 
-wms05AQAAHfAtla/hD2/vSrAuVW/hD3vrSrAvFS/hD2/vSrAtlb3gj2fmyvAuVX3gj3PiyvAvFT3gj2fmysNRk9FIExvY2t3YXJkcw==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AeQEf-S5Vb-NOp20UqvdAtG4ASnCpAOu3QLDuAEjwaQD3Hy-TyOBbKN9vk8MRk9FIE1hZ2l0YXVy.NQudEQ
 
-___FOE Magitaur___
+**ABBA (A/1) Magitaur**
 
-wms05AQAAH+43FK/jTrv7FO6uVW/jTrbj0+Sl1i/jTrh7FPAuVW/jTrf2FXAtla/jTrf5FHAuVW/jTqfoFPAvFS/jTrf5FEMRk9FIE1hZ2l0YXVy
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AeQE_6C3Vb-NOvOwUsGeAY8cwC7qrQHsdudolVTpcMCeAbRroALrrQH_mQG0a6-OAZogE0FCQkEgKEEvMSkgTWFnaXRhdXI.KwONmQ
 
-___ABBA (A/1) Magitaur___
+**ABBA (B/2) Magitaur**
 
-wms05AQAAP/emFS/jTqDzVLg5VW/jTqJg1GMrla/jTrbmVOK41S/jTrdoVPg1Va/jTq/xVHAuVW/jTrf3lOgnVS/jTq/xVHwqFS/jTrZkFITQUJCQSAoQS8xKSBNYWdpdGF1cg==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AeQE_6C3Vb-NOvOwUsGeAY8cwC7qrQHsdudoiUDolwHAngG0a6AC660B_5kBtGvSWtSBARNBQkJBIChCLzIpIE1hZ2l0YXVy.Dtb5sQ
 
-___ABBA (B/2) Magitaur___
+**ABBA (C/3) Magitaur**
 
-wms05AQAAP/emFS/jTqDzVLg5VW/jTqJg1GMrla/jTrbmVOW91S/jTqLmVHg1Va/jTq/xVHAuVW/jTrf3lOgnVS/jTq/xVHykVa/jTqfr1ETQUJCQSAoQi8yKSBNYWdpdGF1cg==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AeQE_6C3Vb-NOvOwUsGeAY8cwC7qrQHsdudogJsBhgLAngG0a6AC660B_5kBtGvMOvF4E0FCQkEgKEMvMykgTWFnaXRhdXI.z6Pg5Q
 
-___ABBA (C/3) Magitaur___
+**BAP (A/1) Magitaur**
 
-wms05AQAAP/emFS/jTqDzVLg5VW/jTqJg1GMrla/jTrbmVOg0la/jTrtrlLg1Va/jTq/xVHAuVW/jTrf3lOgnVS/jTq/xVHs8VW/jTrlqVMTQUJCQSAoQy8zKSBNYWdpdGF1cg==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AeQEf8a1Vb-NOr-hUrFS9X-dPsaIAf6cAc8N_ZwBoyuLjQGWEcpckHKGPMWIARJCQVAgKEEvMSkgTWFnaXRhdXI.kEwdfw
 
-___BAP (A/1) Magitaur___
+**BAP (B/2) Magitaur**
 
-wms05AQAAH+U41S/jTq1oVOo91S/jTr5mFHE0la/jTqPr1LImFS/jTrjzFK6qFS/jTqpkFKQkla/jTqvr1HM8VW/jTqFqlMSQkFQIChBLzEpIE1hZ2l0YXVy
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AeQEf8C9Vb-NOr-WUqta9YoBl0bGfYSVAc8YtCjIkwGFlQGWBtBUkGeMNMWTARJCQVAgKEIvMikgTWFnaXRhdXI.yvkheQ
 
-___BAP (B/2) Magitaur___
+**BAP (C/3) Magitaur**
 
-wms05AQAAH+U41S/jTq1oVOo91S/jTr5mFHE0la/jTqPr1L05VW/jTr3glG6qFS/jTqpkFKQkla/jTqvr1HM8VW/jTqFqlMSQkFQIChCLzIpIE1hZ2l0YXVy
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AeQEf8C9Vb-NOr-hUqta9X-XRsaIAYSVAc8N0nCHeIWVAZYR0FSQcow0xYgBEkJBUCAoQy8zKSBNYWdpdGF1cg.DIwdvA
 
-___BAP (C/3) Magitaur___
+# AAC Cruiserweight M1 (Savage)
 
-wms05AQAAH+U41S/jTq1oVOo91S/jTr5mFHE0la/jTqPr1KSrla/jTrHmVO6qFS/jTqpkFKQkla/jTqvr1HM8VW/jTqFqlMSQkFQIChDLzMpIE1hZ2l0YXVy
+**Standard**
 
-_AAC Cruiserweight M1 (Savage)_
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AekE_8CaDADAmgwA_3yAfQAAgH3_fAC_uwG_uwHAuwG_uwHAuwHAuwG_uwHAuwEIU3RhbmRhcmQ.47X3fQ
 
-___Standard___
+# AAC Cruiserweight M2 (Savage)
 
-wms06QQAAP/AmgwAwJ0LwJcNAMCaDMCaDADAlw3AnQsAwJoMgN8KAIDfCoDWDQCA3wqA1g0AgNYNgN8KAIDWDQhTdGFuZGFyZA==
+**Standard**
 
-_AAC Cruiserweight M2 (Savage)_
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AesE_8CaDADAmgwA_3yAfQAAgH3_fAD_fP98gH3_fIB9gH3_fIB9CFN0YW5kYXJk.yWeIgA
 
-___Standard___
+# AAC Cruiserweight M3 (Savage)
 
-wms06wQAAP/AmgwAwJ0LwJcNAMCaDMCaDADAlw3AnQsAwJoMwJ0LAMCdC8CXDQDAnQvAlw0AwJcNwJ0LAMCXDQhTdGFuZGFyZA==
+**Standard**
 
-_AAC Cruiserweight M3 (Savage)_
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AO0E_6D-Cv-0GI9O4LYN_7QYj07gtg3_tBiw6gGg_gr_tBiw6gHwjQsA8I0LkKcNAPCNC5CnDQCQpw3wjQsAkKcNCFN0YW5kYXJk.h8KiuA
 
-___Standard___
+**Locked Seed**
 
-wms07QQAAP+g/gr/tBiPTuC2Df+0GI9O4LYN/7QYsOoBoP4K/7QYsOoB8I0LAPCNC5CnDQDwjQuQpw0AkKcN8I0LAJCnDQhTdGFuZGFyZA==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AO0E_6D-Cv-0GI9O4LYN_7QYj07gtg3_tBiw6gGg_gr_tBiw6gG8zwsAzqID0MoLALZ35uMMALGHArLmDADGHwtMb2NrZWQgU2VlZA.ozZFSQ
 
-___Locked Seed___
+**Harm Reduction - Billi**
 
-wms07QQAAP+g/gr/tBiPTuC2Df+0GI9O4LYN/7QYsOoBoP4K/7QYsOoBvM8LAM6iA9DKCwC2d+bjDACxhwKy5gwAxh8LTG9ja2VkIFNlZWQ=
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AO0E_9iVCwDw2gK6gAwAlmjGtAwAhhqonw0Az74BoP4K_7QYj07gtg3_tBiPTuC2Df-0GLDqAaD-Cv-0GLDqARZIYXJtIFJlZHVjdGlvbiAtIEJpbGxp.b5Gwog
 
-___Harm Reduction - Billi___
+# AAC Cruiserweight M4 (Savage)
 
-wms07QQAAP/YlQsA8NoCuoAMAJZoxrQMAIYaqJ8NAM++AaD+Cv+0GI9O4LYN/7QYj07gtg3/tBiw6gGg/gr/tBiw6gEWSGFybSBSZWR1Y3Rpb24gLSBCaWxsaQ==
+**Standard**
 
-_AAC Cruiserweight M4 (Savage)_
+https://sourpuh.github.io/waymarkstudio?preset=wms1.Ae8E_8CaDADAmgwAv7sBwLsBAADAuwG_uwEAy4QBy4QByoQBy4QByoQByoQBy4QByoQBCFN0YW5kYXJk._kaKnA
 
-___M8S Aligned___
+Standard with Phase 2 C**
 
-wms07wQAAP/AmgwAgN8KgNYNAMCaDMCaDACA1g2A3woAwJoM9JULAPSVC4qfDQD0lQuKnw0Aip8N9JULAIqfDQtNOFMgQWxpZ25lZA==
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AO8E_8CaDACA3wqA1g0AwJoMwJoM36cS4LMOgN8KAMCaDPSVCwD0lQuKnw0A9JULip8NAIqfDfSVCwCKnw0IU3RhbmRhcmQ.DS5aOw
 
-___M8S Aligned with Phase 2 C___
+# Recollection (Extreme)
 
-wms07wQAAP/AmgwAgN8KgNYNAMCaDMCaDN+nEuCzDoDfCgDAmgz0lQsA9JULip8NAPSVC4qfDQCKnw30lQsAip8NGk04UyBBbGlnbmVkIHdpdGggUGhhc2UgMiBD
+**NAUR**
 
-_Recollection (Extreme)_
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AfcE_8ieDADmmQy7B-nrAYzsAcYDiQPq6wGJ7AGBAeNW2UTeT_dH9E-qSrVW3EcETkFVUg.0KhpgQ
 
-___NAUR___
+**EU PF**
 
-wms09wQAAP+MlwwA/K0K1IoOAKydDL6bDADQhQ6+sgoA5JgM5McLAIzVC6buDADu0Qu87gwAkOQMksgLAMLhDAROQVVS
-
-___EU PF___
-
-wms09wQAAP/AmgwAgN8KgNYNAMCaDMCaDACA1g2A3woAwJoM+qALAPqgC4SUDQD6oAuElA0AhJQN+qALAISUDQVFVSBQRg==
-
-_Hells' Kier (Unreal)_
-
-___Hell's Kier___
-
-wms0+AQAAP/AmgwAwKAKwJQOAMCaDMCaDADAlA7AoAoAwJoM3OkKANzpCqLLDQDc6Qqiyw0AossN3OkKAKLLDQtIZWxsJ3MgS2llcg==
-
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AfcE_8CaDADAmgwAv7sBwLsBAADAuwG_uwEAxXnFecR5xXnEecR5xXnEeQVFVSBQRg.9sCGMA
