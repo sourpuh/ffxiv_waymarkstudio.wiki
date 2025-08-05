@@ -638,9 +638,9 @@ https://sourpuh.github.io/waymarkstudio?preset=wms1.AO0E_9iVCwDw2gK6gAwAlmjGtAwA
 
 https://sourpuh.github.io/waymarkstudio?preset=wms1.Ae8E_8CaDADAmgwAv7sBwLsBAADAuwG_uwEAy4QBy4QByoQBy4QByoQByoQBy4QByoQBCFN0YW5kYXJk._kaKnA
 
-Standard with Phase 2 C**
+**Standard with Phase 2 C**
 
-https://sourpuh.github.io/waymarkstudio?preset=wms1.AO8E_8CaDACA3wqA1g0AwJoMwJoM36cS4LMOgN8KAMCaDPSVCwD0lQuKnw0A9JULip8NAIqfDfSVCwCKnw0IU3RhbmRhcmQ.DS5aOw
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AO8E_8CaDACA3wqA1g0AwJoMwJoM36cS4LMOgN8KAMCaDPSVCwD0lQuKnw0A9JULip8NAIqfDfSVCwCKnw0aTThTIEFsaWduZWQgd2l0aCBQaGFzZSAyIEM.2fpptQ
 
 # Recollection (Extreme)
 
