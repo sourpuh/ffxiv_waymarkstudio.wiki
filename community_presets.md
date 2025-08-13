@@ -651,3 +651,21 @@ https://sourpuh.github.io/waymarkstudio?preset=wms1.AfcE_8ieDADmmQy7B-nrAYzsAcYD
 **EU PF**
 
 https://sourpuh.github.io/waymarkstudio?preset=wms1.AfcE_8CaDADAmgwAv7sBwLsBAADAuwG_uwEAxXnFecR5xXnEecR5xXnEeQVFVSBQRg.9sCGMA
+
+# the Minstrel's Ballad: Nectron's Embrace
+
+**Clockspots**
+
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ARAF_8CaDADAmgwAz4wB0IwBAADQjAHPjAEAr2OvY7Bjr2OwY7Bjr2OwYwpDbG9ja3Nwb3Rz.zv23Bg
+
+**Edges**
+
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ARAF_8CaDACs9wsAu2nQjAGUIwDkrwHPjAGUI49O468BkE7jrwGQTvSAAY9O9IABBUVkZ2Vz.BfPg0g
+
+**JP**
+
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ARAF_8CaDADE7wsAg1KAffwqAPynAf98_CqPTvunAZBO-6cB8C6DUu8ug1ICSlA.xAsfVA
+
+**Four Seasons**
+
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ARAF_8CaDADAnQvbhQIA3IUCAIB94F3_fOBdj07fXZBO312wIrYKryLECgxGb3VyIFNlYXNvbnM.AlAp8w
