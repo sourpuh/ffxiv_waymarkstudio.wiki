@@ -652,7 +652,7 @@ https://sourpuh.github.io/waymarkstudio?preset=wms1.AfcE_8ieDADmmQy7B-nrAYzsAcYD
 
 https://sourpuh.github.io/waymarkstudio?preset=wms1.AfcE_8CaDADAmgwAv7sBwLsBAADAuwG_uwEAxXnFecR5xXnEecR5xXnEeQVFVSBQRg.9sCGMA
 
-# the Minstrel's Ballad: Nectron's Embrace
+# the Minstrel's Ballad: Necron's Embrace
 
 **Clockspots**
 
