@@ -669,3 +669,9 @@ https://sourpuh.github.io/waymarkstudio?preset=wms1.ARAF_8CaDADE7wsAg1KAffwqAPyn
 **Four Seasons**
 
 https://sourpuh.github.io/waymarkstudio?preset=wms1.ARAF_8CaDADAnQvbhQIA3IUCAIB94F3_fOBdj07fXZBO312wIrYKryLECgxGb3VyIFNlYXNvbnM.AlAp8w
+
+# AAC Heavyweight M1 (Savage)
+
+**Static Aetherletting**
+
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ASkF_8CaDADAmgzOcaOSAqSSAs5xzXGkkgKjkgLNcc1xo5ICpJICzXHOcaSSAqOSAs5xDUFldGhlcmxldHRpbmc.PNvNWg
