@@ -686,10 +686,14 @@ https://sourpuh.github.io/waymarkstudio?preset=wms1.ASkF_8CaDADAmgzOcaOSAqSSAs5x
 
 https://sourpuh.github.io/waymarkstudio?preset=wms1.ASsF_8CaDADAmgwAr-oBsOoBAACw6gGv6gEAn5wBn5wBoJwBn5wBoJwBoJwBn5wBoJwBCFN0YW5kYXJk.4GhYsA
 
-
 # AAC Heavyweight M3 (Savage)
 
 **Standard**
 
-https://sourpuh.github.io/waymarkstudio?preset=wms1.AS0F_8CaDADAmgwAn5wBoJwBAACgnAGfnAEAr-oBr-oBsOoBr-oBsOoBsOoBr-oBsOoBCFN0YW5kYXJk.8Oro3Q
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AS0F_8CaDADAmgwAn5wBoJwBAACgnAGfnAEA__kBp8MBgPoBp8MBgPoBqMMB__kBqMMBCFN0YW5kYXJk.NqOJCA
 
+# AAC Heavyweight M4 (Savage)
+
+**P2 Tired**
+
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AS8F_6iaDADcmgwno9UBwNUBI0am1QG91QElIpeAAfx_AwrYgAGpgAEiCFAyIFRpcmVk.c74BTw
