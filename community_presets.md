@@ -672,6 +672,24 @@ https://sourpuh.github.io/waymarkstudio?preset=wms1.ARAF_8CaDADAnQvbhQIA3IUCAIB9
 
 # AAC Heavyweight M1 (Savage)
 
+**Standard**
+
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ASkF_8CaDADAmgwAr-oBsOoBAACw6gGv6gEAt50Bz5wBoJwBn5wBoJwBoJwBn5wBoJwBCFN0YW5kYXJk.Hyw1_w
+
 **Static Aetherletting**
 
-https://sourpuh.github.io/waymarkstudio?preset=wms1.ASkF_8CaDADAmgzOcaOSAqSSAs5xzXGkkgKjkgLNcc1xo5ICpJICzXHOcaSSAqOSAs5xDUFldGhlcmxldHRpbmc.PNvNWg
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ASkF_8CaDADAmgzOcaOSAqSSAs5xzXGkkgKjkgLNcc1xo5ICpJICzXHOcaSSAqOSAs5xFFN0YXRpYyBBZXRoZXJsZXR0aW5n.Gj3Ydw
+
+# AAC Heavyweight M2 (Savage)
+
+**Standard**
+
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ASsF_8CaDADAmgwAr-oBsOoBAACw6gGv6gEAn5wBn5wBoJwBn5wBoJwBoJwBn5wBoJwBCFN0YW5kYXJk.4GhYsA
+
+
+# AAC Heavyweight M3 (Savage)
+
+**Standard**
+
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AS0F_8CaDADAmgwAn5wBoJwBAACgnAGfnAEAr-oBr-oBsOoBr-oBsOoBsOoBr-oBsOoBCFN0YW5kYXJk.8Oro3Q
+
