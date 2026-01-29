@@ -688,9 +688,17 @@ https://sourpuh.github.io/waymarkstudio?preset=wms1.ASsF_8CaDADAmgwAr-oBsOoBAACw
 
 # AAC Heavyweight M3 (Savage)
 
-**Standard**
+**Kindred Inside**
 
-https://sourpuh.github.io/waymarkstudio?preset=wms1.AS0F_8CaDADAmgwAn5wBoJwBAACgnAGfnAEA__kBp8MBgPoBp8MBgPoBqMMB__kBqMMBCFN0YW5kYXJk.NqOJCA
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AS0F__yaDACImwyR-gGftgKQ_AGNtwKA_gGMtwKb_QHWtQLL-wH9wgH8-wGXwwGy_AH4xAGB_gGYwwEcS2luZHJlZCAoSW5zaWRlIENvcm5lciBQcmV5KQ.rCAqdA
+
+**Toxic Friends Inside**
+
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AS0F_8CaDADAmgwAn5wBoJwBAACgnAGfnAEA8_0Bp8MB9P0Bp8MB9P0BqMMB8_0BqMMBIlRveGljIEZyaWVuZHMgKEluc2lkZSBDb3JuZXIgUHJleSk.Hkn3qw
+
+**Toxic Friends Outside**
+
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AS0F_8CaDADAmgwAn5wBoJwBAACgnAGfnAEA__kB76sBgPoB76sBgPoB8KsB__kB8KsBI1RveGljIEZyaWVuZHMgKE91dHNpZGUgQ29ybmVyIFByZXkp.Ou34IQ
 
 # AAC Heavyweight M4 (Savage)
 
