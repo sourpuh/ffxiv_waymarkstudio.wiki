@@ -702,6 +702,10 @@ https://sourpuh.github.io/waymarkstudio?preset=wms1.AS0F_8CaDADAmgwAn5wBoJwBAACg
 
 # AAC Heavyweight M4 (Savage)
 
+**P1 Toxic Friends**
+
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AS8F_8CaDADmmQwfl8EB6sEBURi-wQG1vwF8ufgBm8EBxvcB9cEB4PgB1MEB4fgB9sEBEFAxIFRveGljIEZyaWVuZHM.kLowzg
+
 **P2 Tired**
 
 https://sourpuh.github.io/waymarkstudio?preset=wms1.AS8F_6iaDADcmgwno9UBwNUBI0am1QG91QElIpeAAfx_AwrYgAGpgAEiCFAyIFRpcmVk.c74BTw
