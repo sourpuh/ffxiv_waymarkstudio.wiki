@@ -578,22 +578,6 @@ https://sourpuh.github.io/waymarkstudio?preset=wms1.AeQE_8-RKf_EZpCVE9OaAeGaAQDf
 
 https://sourpuh.github.io/waymarkstudio?preset=wms1.AOQEd8C2Vr-EPb-9KsC5Vb-EPe-tKsC8VL-EPb-9KsC2VveCPZ-bK8C5VfeCPc-LK8C8VPeCPZ-bKw1GT0UgTG9ja3dhcmRz.BJOoUQ
 
-**FOE Magitaur**
-
-https://sourpuh.github.io/waymarkstudio?preset=wms1.AeQEf-S5Vb-NOp20UqvdAtG4ASnCpAOu3QLDuAEjwaQD3Hy-TyOBbKN9vk8MRk9FIE1hZ2l0YXVy.NQudEQ
-
-**ABBA (A/1) Magitaur**
-
-https://sourpuh.github.io/waymarkstudio?preset=wms1.AeQE_6C3Vb-NOvOwUsGeAY8cwC7qrQHsdudolVTpcMCeAbRroALrrQH_mQG0a6-OAZogE0FCQkEgKEEvMSkgTWFnaXRhdXI.KwONmQ
-
-**ABBA (B/2) Magitaur**
-
-https://sourpuh.github.io/waymarkstudio?preset=wms1.AeQE_6C3Vb-NOvOwUsGeAY8cwC7qrQHsdudoiUDolwHAngG0a6AC660B_5kBtGvSWtSBARNBQkJBIChCLzIpIE1hZ2l0YXVy.Dtb5sQ
-
-**ABBA (C/3) Magitaur**
-
-https://sourpuh.github.io/waymarkstudio?preset=wms1.AeQE_6C3Vb-NOvOwUsGeAY8cwC7qrQHsdudogJsBhgLAngG0a6AC660B_5kBtGvMOvF4E0FCQkEgKEMvMykgTWFnaXRhdXI.z6Pg5Q
-
 **BAP (A/1) Magitaur**
 
 https://sourpuh.github.io/waymarkstudio?preset=wms1.AeQEf8a1Vb-NOr-hUrFS9X-dPsaIAf6cAc8N_ZwBoyuLjQGWEcpckHKGPMWIARJCQVAgKEEvMSkgTWFnaXRhdXI.kEwdfw
