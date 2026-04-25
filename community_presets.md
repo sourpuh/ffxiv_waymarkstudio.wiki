@@ -464,6 +464,14 @@ https://sourpuh.github.io/waymarkstudio?preset=wms1.AYQE_8DPJLBt_9IOAO-oAvCoAgAA
 
 https://sourpuh.github.io/waymarkstudio?preset=wms1.AYQE__-0GO_mFwAAj8sBkMsBAACQywGPywEAAIehAoihAgAAiKECh6ECAAZCb3NzIDM.bInL5Q
 
+# Another Aloalo Island
+
+**Ketuduke**
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AZsE_3MATyHZmwH6nAEvetacAemdAcUHsZsB1ZwBkJ0BnZkB6p0B_JsBp5sBnJwBCEtldHVkdWtl.u36yAg
+
+**Lala & Statice**
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AJsEu7myGP-0GJ-iAu_2Fv-0GJniAbH6Fv-0GN7fAcS6GL_PJIn_AcvxGf-0GKDZAdfoGf-0GLncAQ5MYWxhICYgU3RhdGljZQ.jbIHhA
+
 # the Abyssal Fracture (Extreme)
 
 **Safespots for Visceral Whirl**
@@ -693,3 +701,17 @@ https://sourpuh.github.io/waymarkstudio?preset=wms1.AS8F_8CaDADmmQwfl8EB6sEBURi-
 **P2 Tired**
 
 https://sourpuh.github.io/waymarkstudio?preset=wms1.AS8F_6iaDADcmgwno9UBwNUBI0am1QG91QElIpeAAfx_AwrYgAGpgAEiCFAyIFRpcmVk.c74BTw
+
+# Another Merchant's Tale
+
+**Darya**
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ASUF_7DjLffMA6DZQAD_-QGA-gEAAID6Af_5AQD_-QH_-QGA-gH_-QGA-gGA-gH_-QGA-gEFRGFyeWE.GgHknw
+
+**Swordmaster**
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ASUF_aDgFP_5Ad-uYwD_fADgXQDPD69t__kBsG3_-QGwbYD6Aa9tgPoBC1N3b3JkbWFzdGVy._6WkLQ
+
+**Pari corner uptime**
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ASUF___iXN_LBo-iYgCfnAGgnAEAAKCcAZ-cAQDPjAHvqALQjAHvqALQjAHwqALPjAHwqAISUGFyaSBjb3JuZXIgdXB0aW1l.vnbdxw
+
+**Pari BD spurning**
+https://sourpuh.github.io/waymarkstudio?preset=wms1.ASUF___iXN_LBo-iYgCv6gGw6gEAALDqAa_qAQCw6gGv6gGw6gGw6gGv6gGw6gGv6gGv6gEQUGFyaSBCRCBzcHVybmluZw.mYlyAQ
