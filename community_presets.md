@@ -715,3 +715,17 @@ https://sourpuh.github.io/waymarkstudio?preset=wms1.ASUF___iXN_LBo-iYgCfnAGgnAEA
 
 **Pari BD spurning**
 https://sourpuh.github.io/waymarkstudio?preset=wms1.ASUF___iXN_LBo-iYgCv6gGw6gEAALDqAa_qAQCw6gGv6gGw6gGw6gGv6gGw6gGv6gGv6gEQUGFyaSBCRCBzcHVybmluZw.mYlyAQ
+
+# Forked Tower: Blood
+
+**Twin Snakes**
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AUIF8O_ubb_Qd9S0VYedAfuJAYydAeOTAYydAeaQAY2dAeaTAQtUd2luIFNuYWtlcw.wwJDrA
+
+**Sword Dancer**
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AUIF_4CfSZ-jUoD4VQDngQKmtgGltgHogQIAprYBprYBAOiBAqW2Aaa2AeeBAgCltgGltgEMU3dvcmQgRGFuY2Vy.09DWpw
+
+**Necrophobia**
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AUIF_8CaDL-wWIDUYQCV5QHwqwEAAJblAe-rAQDJcu-rAcpy76sBynLwqwHJcvCrAQ9OZWNybzogU2hyb3VkIDI.l4QcyA
+
+**Index**
+https://sourpuh.github.io/waymarkstudio?preset=wms1.AEIFdwC_v1OP4U3jeb-_U5eOTOR5v79Tl45M43m9v1Pnmk0Avb9T78dL5Hm9v1Pnmk0FSW5kZXg.2ekS-g
